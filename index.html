@@ -1,0 +1,1123 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>كتاب قيادة المنظمة التفاعلي</title>
+<meta name="claude:search" content="كتاب تفاعلي باللغة العربية بأسلوب الرسم اليدوي (سكتش نوت) على خلفية بيضاء، مقسم إلى فصول وصفحات يتنقل بينها القارئ بالأزرار أو الفهرس. يشرح بيئة العمل المدرسية والرفاه والأمان النفسي، وإدارة الأداء وتقويم المعلمين، والحوارات المنفتحة على التعلم، مع ترجمة عربية لمراجعة OECD حول تقويم المعلمين. يضم بطاقات قابلة للقلب وتبويبات واختبارًا قصيرًا وميزانًا تفاعليًا.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marhey:wght@400;600;700&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#14171d);--ink:light-dark(#262a31,#ece8df);--mut:light-dark(#5d646e,#a8adb6);
+--paper:light-dark(#ffffff,#1b1f27);--line:light-dark(#262a31,#d8d2c6);--soft:light-dark(#f4f2ee,#222731);
+--t:light-dark(#0f8b8d,#43c4c6);--t2:light-dark(#d7f0ee,#173b3c);
+--o:light-dark(#d96f14,#f2a65a);--o2:light-dark(#fde9d3,#45301b);
+--p:light-dark(#5b4bb7,#ab9ff2);--p2:light-dark(#e6e2fa,#2c2850);
+--r:light-dark(#c2365a,#f0809d);--r2:light-dark(#fbdde5,#46202b);
+--y:light-dark(#fff3b0,#4a4322);--ok:light-dark(#2d7a3e,#7fd18f);
+--hd:255px 15px 225px 15px/15px 225px 15px 255px;--hd2:15px 255px 15px 225px/225px 15px 255px 15px;
+--c:var(--t);--c2:var(--t2)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+html{scroll-padding-top:80px}
+body{background:var(--bg);color:var(--ink);font:17px/1.75 Tajawal,"Segoe UI",Tahoma,sans-serif;overflow-x:clip}
+h1,h2,h3,h4,.hand{font-family:Marhey,Tajawal,cursive;font-weight:600;line-height:1.3}
+button{font:inherit;color:inherit}
+a{color:var(--c)}
+:focus-visible{outline:3px solid var(--o);outline-offset:3px}
+.c0{--c:var(--ink);--c2:var(--soft)}.c1{--c:var(--t);--c2:var(--t2)}.c2{--c:var(--o);--c2:var(--o2)}.c3{--c:var(--p);--c2:var(--p2)}.c4{--c:var(--r);--c2:var(--r2)}
+
+/* top bar */
+header{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:2px solid var(--line);}
+.bar{display:flex;align-items:center;gap:12px;padding:8px max(16px,3vw);min-height:60px}
+.bar h1{font-size:clamp(17px,2.4vw,22px);margin:0;flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:6px 16px;border:2px solid var(--line);border-radius:var(--hd);background:var(--paper);cursor:pointer;font-weight:700}
+.btn:hover{background:var(--c2)}
+.btn .ic{width:22px;height:22px}
+.prog{height:6px;background:var(--soft)}.prog i{display:block;height:100%;width:0;background:var(--c);transition:width .3s}
+.pgn{font-size:14px;color:var(--mut);white-space:nowrap}
+
+/* layout */
+.wrap{display:grid;grid-template-columns:minmax(0,1fr);max-width:1320px;margin:0 auto}
+nav.toc{position:fixed;inset:0 0 0 auto;width:min(340px,88vw);background:var(--paper);border-inline-start:2px solid var(--line);z-index:40;overflow:auto;padding:16px 16px 40px;transform:translateX(105%);transition:transform .25s}
+nav.toc.open{transform:none}
+.scrim{position:fixed;inset:0;background:#0006;z-index:30}
+@media(min-width:1100px){.wrap{grid-template-columns:300px minmax(0,1fr)}nav.toc{position:sticky;top:68px;height:calc(100vh - 68px);transform:none;width:auto;z-index:1;border-inline-start:0;border-inline-end:2px dashed var(--line);background:var(--bg)}#tocBtn,.scrim{display:none!important}}
+.toc h3{font-size:16px;margin:18px 0 6px;color:var(--c);display:flex;gap:8px;align-items:center}
+.toc h3 .ic{width:22px;height:22px}
+.toc ol{list-style:none;margin:0;padding:0}
+.toc a{display:block;padding:7px 12px;border-radius:var(--hd);text-decoration:none;color:var(--ink);font-size:15px;line-height:1.45}
+.toc a:hover{background:var(--c2)}
+.toc a[aria-current]{background:var(--c2);font-weight:800;box-shadow:inset -4px 0 0 var(--c)}
+
+main{padding:clamp(16px,3vw,40px) max(16px,4vw) 40px}
+.page{max-width:980px;margin:0 auto;animation:fade .35s ease}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.chip{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:700;color:var(--c);background:var(--c2);padding:4px 14px;border-radius:var(--hd)}
+.chip .ic{width:20px;height:20px}
+.page h2{font-size:clamp(30px,5vw,46px);margin:12px 0 6px;line-height:1.15}
+.page h2 + .lead{margin-top:0}
+.lead{font-size:clamp(18px,2.2vw,21px);color:var(--mut);max-width:62ch}
+.page h3{font-size:clamp(21px,2.8vw,26px);margin:34px 0 12px;display:flex;gap:10px;align-items:center}
+.page h3 .ic{width:30px;height:30px;color:var(--c)}
+.page h4{font-size:18px;margin:6px 0}
+p{margin:.5em 0 .9em;max-width:70ch}
+.hl{background:linear-gradient(transparent 55%,var(--c2) 55%);padding:0 2px;font-weight:700}
+.hly{background:linear-gradient(transparent 50%,var(--y) 50%);padding:0 2px}
+ul.dots{padding-inline-start:1.2em;margin:.4em 0 1em}
+ul.dots li{margin:.3em 0}
+ul.dots li::marker{color:var(--c);content:"✦  "}
+
+/* sketch components */
+.ic{width:1em;height:1em;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none;vertical-align:-.15em}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));margin:16px 0}
+.g2{grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr))}
+.card{border:2.5px solid var(--line);border-radius:var(--hd);padding:16px 18px;background:var(--paper);position:relative}
+.card:nth-child(even){border-radius:var(--hd2)}
+.card > .ic{width:40px;height:40px;color:var(--c);display:block;margin-bottom:4px}
+.card p{margin:.2em 0 0;font-size:16px}
+.card.fill{background:var(--c2)}
+.card.k1{--c:var(--t);--c2:var(--t2)}.card.k2{--c:var(--o);--c2:var(--o2)}.card.k3{--c:var(--p);--c2:var(--p2)}.card.k4{--c:var(--r);--c2:var(--r2)}
+.num{font-family:Marhey,cursive;font-size:22px;width:44px;height:44px;display:grid;place-items:center;border:2.5px solid var(--c);color:var(--c);border-radius:50% 45% 52% 48%/48% 52% 46% 54%;flex:none;background:var(--paper)}
+.chain{display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin:18px 0}
+.bub{border:2.5px solid var(--c);background:var(--c2);border-radius:var(--hd);padding:10px 16px;font-weight:700;text-align:center;flex:1 1 120px;font-size:16px}
+.bub:nth-of-type(even){border-radius:var(--hd2)}
+.arr{width:46px;height:20px;fill:none;stroke:var(--c);stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;flex:none}
+@media(max-width:640px){.chain{flex-direction:column;align-items:stretch}.chain .arr{transform:rotate(-90deg);align-self:center}}
+.note{background:var(--y);padding:16px 20px;margin:22px 0;border-radius:2px 2px 30px 2px;box-shadow:3px 4px 0 #0002;transform:rotate(-.6deg);max-width:720px}
+.note b:first-child{font-family:Marhey,cursive;display:block;margin-bottom:4px}
+.qt{margin:20px 0;padding:16px 22px;border:2.5px solid var(--c);border-radius:var(--hd);background:var(--paper);position:relative;max-width:760px}
+.qt::after{content:"";position:absolute;bottom:-14px;right:40px;width:22px;height:22px;background:var(--paper);border:2.5px solid var(--c);border-top:0;border-left:0;transform:rotate(45deg) skew(10deg,10deg)}
+.qt p{margin:0;font-size:18px}
+.qt cite{display:block;font-style:normal;color:var(--mut);font-size:14px;margin-top:6px}
+.src{font-size:14px;color:var(--mut);display:flex;gap:6px;align-items:baseline;margin-top:28px;border-top:2px dashed var(--soft);padding-top:12px;max-width:none}
+.vs{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:12px;align-items:stretch;margin:18px 0}
+.vs .mid{font-family:Marhey,cursive;font-size:26px;align-self:center;color:var(--c)}
+@media(max-width:640px){.vs{grid-template-columns:minmax(0,1fr)}.vs .mid{text-align:center}}
+.bad{--c:var(--r);--c2:var(--r2)}.good{--c:var(--t);--c2:var(--t2)}
+.x{text-decoration:line-through;text-decoration-color:var(--r);text-decoration-thickness:3px;color:var(--mut)}
+figure{margin:20px 0}
+figure svg.ill{width:100%;height:auto;display:block}
+figcaption{font-size:14px;color:var(--mut);text-align:center}
+svg.ill text{font-family:Marhey,Tajawal,cursive;fill:var(--ink)}
+.sk{fill:none;stroke:var(--line);stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+
+/* steps */
+ol.steps{list-style:none;padding:0;margin:18px 0;counter-reset:s;display:grid;gap:14px}
+ol.steps li{counter-increment:s;display:grid;grid-template-columns:48px minmax(0,1fr);gap:4px 14px;align-items:start}
+ol.steps li::before{content:counter(s);grid-row:span 2;font-family:Marhey,cursive;font-size:22px;width:44px;height:44px;display:grid;place-items:center;border:2.5px solid var(--c);color:var(--c);border-radius:50% 45% 52% 48%/48% 52% 46% 54%;background:var(--c2)}
+ol.steps b{font-size:18px}
+ol.steps span{color:var(--ink)}
+.say{display:inline-block;background:var(--paper);border:2px dashed var(--c);border-radius:14px;padding:2px 12px;margin:4px 0;font-family:Marhey,cursive;font-size:15px}
+
+/* flip */
+.flip{display:flex;flex-direction:column;align-items:flex-start;text-align:start;gap:6px;min-height:170px;width:100%;border:2.5px solid var(--line);border-radius:var(--hd);background:var(--paper);padding:16px 18px;cursor:pointer;position:relative}
+.flip .ic{width:38px;height:38px;color:var(--c)}
+.flip .f{font-family:Marhey,cursive;font-size:19px;font-weight:600}
+.flip .b{display:none;font-size:16px}
+.flip .hint{margin-top:auto;font-size:13px;color:var(--mut)}
+.flip[aria-pressed=true]{background:var(--c2);border-color:var(--c)}
+.flip[aria-pressed=true] .b{display:block}
+.flip[aria-pressed=true] .hint{display:none}
+.flip[aria-pressed=true] .f{font-size:16px;color:var(--c)}
+
+/* tabs */
+.tabs{margin:18px 0}
+.tl{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.tl button{min-height:44px;padding:6px 16px;border:2px solid var(--line);border-radius:var(--hd);background:var(--paper);cursor:pointer;font-weight:700}
+.tl button[aria-selected=true]{background:var(--c);color:var(--bg);border-color:var(--c)}
+.tp{border:2.5px solid var(--c);border-radius:var(--hd2);padding:18px 20px;background:var(--paper)}
+.tp > :first-child{margin-top:0}
+
+/* quiz */
+.quiz{display:grid;gap:14px;margin:16px 0}
+.qi{border:2px solid var(--line);border-radius:var(--hd);padding:14px 16px;background:var(--paper)}
+.qi .s{font-family:Marhey,cursive;font-size:17px;margin:0 0 10px}
+.qi .o{display:flex;flex-wrap:wrap;gap:8px}
+.qi .o button{min-height:44px;padding:4px 14px;border:2px solid var(--line);border-radius:999px;background:var(--soft);cursor:pointer}
+.qi .fb{margin:10px 0 0;font-size:15px;font-weight:700}
+.qi.ok{border-color:var(--ok)}.qi.ok .fb{color:var(--ok)}
+.qi.no{border-color:var(--r)}.qi.no .fb{color:var(--r)}
+.score{font-family:Marhey,cursive;color:var(--c)}
+
+/* balance */
+.bal{border:2.5px solid var(--line);border-radius:var(--hd);padding:16px;background:var(--paper);margin:18px 0}
+.bal input{width:100%;accent-color:var(--o);height:44px}
+.bal .lbls{display:flex;justify-content:space-between;font-weight:800;font-size:15px}
+.bal .out{min-height:80px;margin-top:8px;padding:12px 16px;border-radius:var(--hd2);background:var(--c2)}
+#beam{transition:transform .2s;transform-origin:300px 70px}
+
+/* spectrum */
+.spec{margin:18px 0}
+.spec .track{height:14px;border-radius:10px;background:linear-gradient(to left,var(--r),var(--p) 50%,var(--t));margin:8px 0}
+.spec .ends{display:flex;justify-content:space-between;font-family:Marhey,cursive;font-size:16px}
+.spec .tags{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.spec .tags div{flex:1 1 220px;display:flex;flex-wrap:wrap;gap:6px;align-content:flex-start}
+.spec .tags div:last-child{justify-content:flex-end}
+.tag{border:2px solid var(--line);border-radius:var(--hd);padding:2px 12px;font-size:15px;background:var(--paper)}
+
+/* pager */
+.pager{display:flex;justify-content:space-between;align-items:center;gap:12px;max-width:980px;margin:40px auto 0;padding-top:18px;border-top:2.5px dashed var(--line)}
+.pager .btn{font-family:Marhey,cursive}
+.pager .btn[disabled]{opacity:.35;cursor:default}
+.go{display:inline-flex;align-items:center;gap:6px;font-weight:800;text-decoration:none;border-bottom:2px dashed var(--c);color:var(--c)}
+.srcs{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));margin:18px 0}
+.srcs a{text-decoration:none;color:var(--ink)}
+.srcs .card:hover{background:var(--c2)}
+.tiny{font-size:14px;color:var(--mut)}
+table{border-collapse:collapse;width:100%}
+.scroll{overflow-x:auto}
+td,th{border:2px solid var(--line);padding:10px 12px;vertical-align:top;text-align:start}
+th{background:var(--c2);font-family:Marhey,cursive;font-weight:600}
+.cover{display:grid;gap:18px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:900px){.cover{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);align-items:center}}
+.cover h2{font-size:clamp(36px,6vw,52px);line-height:1.1}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:6.5em;margin-inline-start:-7em;white-space:normal;font-weight:800}.stack td:empty{display:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+<filter id="rough"><feTurbulence type="fractalNoise" baseFrequency="0.025" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="3.2"/></filter>
+<symbol id="i-house" viewBox="0 0 24 24"><path d="M3 11.5 12 3.5l9 8M5.5 10v10.5h13V10M10 20.5v-5.5h4v5.5"/></symbol>
+<symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20c-7-5-9.5-9-7.6-12.6C6.2 4 10 4.4 12 7.3c2-2.9 5.8-3.3 7.6.1C21.5 11 19 15 12 20z"/></symbol>
+<symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4-3.8 7.4-8 9-4.2-1.6-8-5-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></symbol>
+<symbol id="i-ear" viewBox="0 0 24 24"><path d="M7 9.5C7 5.5 10 3 13.5 3S20 5.5 20 9c0 4-4.5 4.6-4.5 8.4 0 2.7-2.7 4.2-5 3.1"/><path d="M10.5 9.5c0-1.6 1.4-2.8 3-2.6 1.8.2 2.6 2.2 1.4 3.7"/></symbol>
+<symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 4.5h16v10.5h-8.5L6.5 19.5V15H4z"/><path d="M8 9h8M8 12h5"/></symbol>
+<symbol id="i-bulb" viewBox="0 0 24 24"><path d="M9 18h6M10 21h4M12 3c-4 0-6.5 3-6.5 6.5 0 2.5 1.5 4 3 5.5v1.5h7V15c1.5-1.5 3-3 3-5.5C18.5 6 16 3 12 3z"/></symbol>
+<symbol id="i-people" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-4.5 3-7 6-7s6 2.5 6 7"/><circle cx="17" cy="9" r="2.5"/><path d="M16.3 13.2c3-.3 4.9 2.3 4.9 5.8"/></symbol>
+<symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M7 21h10M4 7h16M4 7l-2.5 6h5zM20 7l-2.5 6h5z"/></symbol>
+<symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></symbol>
+<symbol id="i-star" viewBox="0 0 24 24"><path d="M12 3l2.6 6 6.4.5-5 4.1 1.6 6.4-5.6-3.5L6.4 20 8 13.6 3 9.5 9.4 9z"/></symbol>
+<symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.3"/></symbol>
+<symbol id="i-book" viewBox="0 0 24 24"><path d="M3 5c3-1 6-1 9 1 3-2 6-2 9-1v14c-3-1-6-1-9 1-3-2-6-2-9-1zM12 6v14"/></symbol>
+<symbol id="i-clip" viewBox="0 0 24 24"><rect x="5" y="4.5" width="14" height="16.5" rx="2"/><path d="M9 3h6v3H9zM8.5 11h7M8.5 15h4.5"/></symbol>
+<symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12c3-5.5 7-7 10-7s7 1.5 10 7c-3 5.5-7 7-10 7s-7-1.5-10-7z"/><circle cx="12" cy="12" r="3"/></symbol>
+<symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4M4 20h16M8 16v-4M12 16V8M16 16v-6"/></symbol>
+<symbol id="i-key" viewBox="0 0 24 24"><circle cx="8" cy="8" r="4.5"/><path d="M11.3 11.3 20 20M16.5 16.5l2-2M18.5 18.5l2-2"/></symbol>
+<symbol id="i-mega" viewBox="0 0 24 24"><path d="M3 10v4h3l9 5V5L6 10zM18.5 9c1.5 1.5 1.5 4.5 0 6"/></symbol>
+<symbol id="i-link" viewBox="0 0 24 24"><rect x="2.5" y="8.5" width="11" height="7" rx="3.5"/><rect x="10.5" y="8.5" width="11" height="7" rx="3.5"/></symbol>
+<symbol id="i-ladder" viewBox="0 0 24 24"><path d="M7 3v18M17 3v18M7 7.5h10M7 12h10M7 16.5h10"/></symbol>
+<symbol id="i-coin" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 6.5v11M14.5 9.5c0-1.6-5-1.6-5 .6s5 1.6 5 4c0 2-5 2-5 .4"/></symbol>
+<symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></symbol>
+<symbol id="i-flag" viewBox="0 0 24 24"><path d="M5 21V3M5 4h13l-3 4 3 4H5"/></symbol>
+<symbol id="i-video" viewBox="0 0 24 24"><rect x="3" y="6" width="13" height="12" rx="2"/><path d="M16 10.5 21 7.5v9L16 13.5"/></symbol>
+<symbol id="i-doc" viewBox="0 0 24 24"><path d="M6 3h8l5 5v13H6zM14 3v5h5M9 13h7M9 17h5"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5 10 17.5 19 7"/></symbol>
+<symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+<symbol id="i-q" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5c0-2.5 5-2.5 5 .5 0 2-2.5 2-2.5 4.5M12 17.5v.1"/></symbol>
+<symbol id="i-cycle" viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.6-5.9M20 4v4.5h-4.5"/></symbol>
+<symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6.5h16M4 12h16M4 17.5h11"/></symbol>
+<symbol id="i-seed" viewBox="0 0 24 24"><path d="M12 21v-8M12 13C12 8 8 6 4 6c0 4 3 7 8 7zM12 11c0-4 3-6.5 8-6.5 0 4-3.5 6.5-8 6.5"/></symbol>
+<symbol id="i-hand" viewBox="0 0 24 24"><path d="M3 13l4-4 3 1 4-3 3 1 4 4M6 12l4 4c1 1 2.5 1 3.5 0l4-4M9 15l2 2M11.5 13.5l2 2"/></symbol>
+<symbol id="i-gear" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3.2"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M5.3 18.7l2.1-2.1M16.6 7.4l2.1-2.1"/></symbol>
+</defs>
+</svg>
+<header class="c1" id="hdr">
+<div class="bar">
+<button class="btn" id="tocBtn" type="button" aria-controls="toc" aria-expanded="false"><svg class="ic" viewBox="0 0 24 24"><use href="#i-menu"/></svg>الفهرس</button>
+<h1>قيادة المنظمة · كتاب تفاعلي</h1>
+<span class="pgn" id="pgn"></span>
+</div>
+<div class="prog"><i id="progBar"></i></div>
+</header>
+<div class="wrap">
+<nav class="toc" id="toc" aria-label="فهرس الكتاب"></nav>
+<main id="main"><div class="page"><h2>جارٍ فتح الكتاب…</h2></div></main>
+</div>
+<div class="scrim" id="scrim" hidden></div>
+<script>
+const ic=(n,c='')=>`<svg class="ic ${c}" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-${n}"/></svg>`;
+const AR='<svg class="arr" viewBox="0 0 60 24" aria-hidden="true"><path d="M56 13C40 5 22 19 6 11M14 4 5 11l8 7"/></svg>';
+const chain=a=>`<div class="chain">${a.map(x=>`<div class="bub">${x}</div>`).join(AR)}</div>`;
+const card=(i,t,b,c='')=>`<div class="card ${c}">${i?ic(i):''}<h4>${t}</h4><p>${b}</p></div>`;
+const note=t=>`<aside class="note">${t}</aside>`;
+const src=t=>`<p class="src">${ic('doc')}<span>${t}</span></p>`;
+const flip=(i,f,b)=>`<button class="flip" type="button" aria-pressed="false">${ic(i)}<span class="f">${f}</span><span class="b">${b}</span><span class="hint">اضغط لكشف المعنى</span></button>`;
+const tabs=a=>`<div class="tabs"><div class="tl" role="tablist">${a.map((x,i)=>`<button role="tab" type="button" aria-selected="${i==0}" data-tab="${i}">${x[0]}</button>`).join('')}</div>${a.map((x,i)=>`<div class="tp" role="tabpanel"${i?' hidden':''}>${x[1]}</div>`).join('')}</div>`;
+const quote=(w,t)=>`<blockquote class="qt"><p>${t}</p><cite>${w}</cite></blockquote>`;
+const steps=a=>`<ol class="steps">${a.map(x=>`<li><b>${x[0]}</b><span>${x[1]}</span></li>`).join('')}</ol>`;
+const go=(id,t)=>`<a class="go" href="#${id}" data-go="${id}">${t} ←</a>`;
+const ul=a=>`<ul class="dots">${a.map(x=>`<li>${x}</li>`).join('')}</ul>`;
+const grid=(a,c='')=>`<div class="grid ${c}">${a.join('')}</div>`;
+
+const V1='ترجمة فيديو الحقيبة الأولى – بنك الموارد: «قيادة المنظمة – المستوى الأساسي». حوار بين ربيكا (المقدِّمة) ونادية ديالجنا-كامبيل، قائدة برنامج في معهد التربية بجامعة كلية لندن (UCL).';
+const V2='ترجمة فيديو الحقيبة الثانية – بنك موارد الميسّر: «قيادة المنظمة: إدارة الموارد والكوادر البشرية». حوار بين ناديا ديالجانا وكيت باري، قائدتي برنامج في جامعة كلية لندن (UCL).';
+const OLC='ترجمة: Open-to-Learning Conversations | A Guide for School and Trust Leaders (الحوارات المنفتحة على التعلّم: دليل لقادة المدارس والمجموعات المدرسية).';
+const OE=p=>`ترجمة عن: Isoré, M. (2009). Teacher Evaluation: Current Practices in OECD Countries and a Literature Review. OECD Education Working Papers No. 23 — الفقرات ${p}.`;
+
+const PARTS=[
+ {n:'المدخل',c:'c0',i:'book'},
+ {n:'الجزء الأول: بيئة العمل المدرسية',c:'c1',i:'house'},
+ {n:'الجزء الثاني: إدارة الأداء وتقويم المعلمين',c:'c2',i:'scale'},
+ {n:'الجزء الثالث: الحوارات المنفتحة على التعلّم',c:'c3',i:'chat'},
+ {n:'الجزء الرابع: تقويم المعلمين في دول OECD',c:'c4',i:'globe'},
+ {n:'الخاتمة',c:'c0',i:'link'}
+];
+
+const P=[];
+const add=(id,k,t,h)=>P.push({id,k,t,h});
+
+/* ============ COVER ============ */
+add('cover',0,'الغلاف',`
+<div class="cover">
+<div>
+<span class="chip">${ic('book')}بنك موارد المدرب المركزي</span>
+<h2>قيادة المنظمة<br>كتاب تفاعلي مصوَّر</h2>
+<p class="lead">قراءة بصرية في أربعة مصادر يستند إليها البرنامج: بيئة العمل المدرسية، وإدارة الأداء، والحوارات المنفتحة على التعلّم، وتقويم المعلمين في دول منظمة التعاون الاقتصادي والتنمية، مع ترجمة عربية للنصين الإنجليزيين.</p>
+<p><a class="btn" href="#v1-0" data-go="v1-0">ابدأ القراءة ←</a></p>
+</div>
+<figure>
+<svg class="ill" viewBox="0 0 600 420" role="img" aria-label="كتاب مفتوح تخرج منه أربع أفكار: بيئة العمل، وإدارة الأداء، والحوارات، والتقويم">
+<g filter="url(#rough)">
+<path d="M300 360C240 325 150 322 60 345V140C150 118 240 122 300 160Z" fill="var(--paper)" class="sk"/>
+<path d="M300 360C360 325 450 322 540 345V140C450 118 360 122 300 160Z" fill="var(--paper)" class="sk"/>
+<path d="M300 160V360" class="sk"/>
+<path d="M95 190c50-10 110-10 170 8M95 225c50-10 110-10 170 8M95 260c50-10 110-10 170 8M95 295c50-10 110-10 150 4M335 198c60-18 120-18 170-8M335 233c60-18 120-18 170-8M335 268c60-18 120-18 170-8M355 303c60-16 100-16 150-6" class="sk" stroke-width="1.6" opacity=".45"/>
+<path d="M150 150C140 110 110 95 92 88M255 140C255 95 240 70 228 52M345 140C345 95 362 70 375 52M450 150C462 110 490 95 508 88" class="sk" stroke-dasharray="6 7"/>
+<circle cx="80" cy="70" r="46" fill="var(--t2)" stroke="var(--t)" stroke-width="3"/>
+<circle cx="222" cy="40" r="38" fill="var(--o2)" stroke="var(--o)" stroke-width="3"/>
+<circle cx="380" cy="40" r="38" fill="var(--p2)" stroke="var(--p)" stroke-width="3"/>
+<circle cx="520" cy="70" r="46" fill="var(--r2)" stroke="var(--r)" stroke-width="3"/>
+</g>
+<use href="#i-house" x="56" y="46" width="48" height="48" style="color:var(--t)" class="ic"/>
+<use href="#i-scale" x="200" y="18" width="44" height="44" style="color:var(--o)" class="ic"/>
+<use href="#i-chat" x="358" y="18" width="44" height="44" style="color:var(--p)" class="ic"/>
+<use href="#i-globe" x="496" y="46" width="48" height="48" style="color:var(--r)" class="ic"/>
+<text x="80" y="135" text-anchor="middle" font-size="19">بيئة العمل</text>
+<text x="222" y="100" text-anchor="middle" font-size="19">إدارة الأداء</text>
+<text x="380" y="100" text-anchor="middle" font-size="19">الحوارات</text>
+<text x="520" y="135" text-anchor="middle" font-size="19">التقويم</text>
+<text x="300" y="402" text-anchor="middle" font-size="20" style="fill:var(--mut)">العلاقات هي اللبنات الأساسية للتعلّم</text>
+</svg>
+</figure>
+</div>
+<h3>${ic('book')}مصادر الكتاب الأربعة</h3>
+<div class="srcs">
+<a href="#v1-0" data-go="v1-0"><div class="card k1">${ic('video')}<h4>فيديو الحقيبة الأولى</h4><p>بيئة العمل، والرفاه، والأمان النفسي، والانفتاح على التعلّم، ومشاركة أولياء الأمور.</p></div></a>
+<a href="#v2-0" data-go="v2-0"><div class="card k2">${ic('video')}<h4>فيديو الحقيبة الثانية</h4><p>الغرض من تقويم الأداء، والمبادئ الأربعة، والشواهد، وحوارات تقويم الأداء.</p></div></a>
+<a href="#olc-0" data-go="olc-0"><div class="card k3">${ic('doc')}<h4>دليل الحوارات المنفتحة على التعلّم</h4><p>ترجمة كاملة للدليل الإنجليزي المستند إلى أعمال فيفيان روبنسون.</p></div></a>
+<a href="#oe-0" data-go="oe-0"><div class="card k4">${ic('globe')}<h4>تقويم المعلمين في دول OECD</h4><p>ترجمة عربية مكثفة لورقة مارلين إيزوريه، مرتبة وفق أقسامها وأرقام فقراتها.</p></div></a>
+</div>
+${note(`<b>كيف تقرأ هذا الكتاب؟</b>تنقّل بزرّي «التالي» و«السابق» أسفل كل صفحة، أو بأسهم لوحة المفاتيح، أو افتح «الفهرس». البطاقات التي تحمل عبارة «اضغط لكشف المعنى» تنقلب عند الضغط، والتبويبات تعرض وجهًا آخر للفكرة. يتذكر الكتاب آخر صفحة وصلت إليها.`)}
+`);
+
+/* ============ PART 1 ============ */
+add('v1-0',1,'بيئة العمل: مدخل الجزء',`
+<h2>بيئة العمل المدرسية</h2>
+<p class="lead">لماذا يولي البرنامج بيئة العمل كل هذا الاهتمام؟ وكيف يبني مديرو المدارس ثقافات مدرسية منتجة؟</p>
+<p>يهدف الفيديو، إلى جانب المواد التدريبية ودليل المدرب، إلى توضيح الأفكار البحثية الرئيسية التي يستند إليها هذا الجزء من البرنامج والتعمق في فهمها، واستكشاف أهميتها للممارسات الفعلية لمديري المدارس. ويدور حول أربعة مداخل لبناء ثقافة مدرسية منتجة:</p>
+${grid([card('heart','تعزيز الرفاه','رفاه منسوبي المدرسة بوصفه حلقة وصل بين القيادة والمناخ الصفي.','k1'),card('shield','ترسيخ الثقة','والأمان النفسي الذي يتيح التعبير بصراحة.','k2'),card('bulb','الانفتاح على التعلّم','أن يكون القائد نموذجًا في التعامل مع آرائه بوصفها افتراضات.','k3'),card('people','مشاركة أولياء الأمور','شراكة متمحورة حول التعلّم، لا مجرد تواصل.','k4')])}
+${src(V1)}
+`);
+
+add('v1-1',1,'لماذا بيئة العمل؟',`
+<span class="chip">${ic('house')}الفكرة المحورية</span>
+<h2>بيئة العمل هي الأساس الذي يُبنى عليه كل ما يلي</h2>
+<p class="lead">المقصود ببيئة العمل في جوهرها: <span class="hl">الظروف التي يعمل في ظلها الأفراد داخل المدرسة</span>.</p>
+<figure>
+<svg class="ill" viewBox="0 0 640 400" role="img" aria-label="بيت سقفه نتائج بيئة العمل وأعمدته تجارب الأفراد وأساسه بيئة العمل المنتجة">
+<g filter="url(#rough)">
+<path d="M70 150 320 30 570 150Z" fill="var(--t2)" stroke="var(--t)" stroke-width="3"/>
+<rect x="95" y="160" width="80" height="170" fill="var(--paper)" class="sk"/>
+<rect x="215" y="160" width="80" height="170" fill="var(--paper)" class="sk"/>
+<rect x="345" y="160" width="80" height="170" fill="var(--paper)" class="sk"/>
+<rect x="465" y="160" width="80" height="170" fill="var(--paper)" class="sk"/>
+<rect x="50" y="335" width="540" height="50" fill="var(--o2)" stroke="var(--o)" stroke-width="3"/>
+</g>
+<text x="320" y="95" text-anchor="middle" font-size="19">جودة التدريس · العلاقات الإيجابية</text>
+<text x="320" y="128" text-anchor="middle" font-size="19">التحسين المستدام</text>
+<g font-size="15" text-anchor="middle">
+<text x="135" y="230">الشعور</text><text x="135" y="252">بالثقة</text><text x="135" y="274">الممنوحة</text>
+<text x="255" y="230">الدعم</text><text x="255" y="252">الذي</text><text x="255" y="274">يتلقونه</text>
+<text x="385" y="230">التعبير</text><text x="385" y="252">عن الآراء</text><text x="385" y="274">بصراحة</text>
+<text x="505" y="230">الثقة</text><text x="505" y="252">بقدرتهم على</text><text x="505" y="274">أداء أدوارهم</text>
+</g>
+<text x="320" y="367" text-anchor="middle" font-size="20">بيئة العمل المنتجة</text>
+</svg>
+<figcaption>رسم توضيحي: الأعمدة هي الكيفية التي يختبر بها الأفراد العمل، والسقف هو ما تدعمه بيئة العمل المنتجة.</figcaption>
+</figure>
+<div class="vs">
+<div class="card bad">${ic('x')}<h4>لا يتحقق التحسين المدرسي بمجرد…</h4><p><span class="x">وجود السياسات</span> · <span class="x">البُنى التنظيمية</span></p></div>
+<div class="mid">بل</div>
+<div class="card good">${ic('check')}<h4>يتأثر بالكيفية التي يختبر بها الأفراد العمل</h4><p>بمدى شعورهم بالثقة والدعم، وقدرتهم على التعبير بصراحة، وثقتهم بقدرتهم على أداء أدوارهم.</p></div>
+</div>
+<h3>${ic('target')}ماذا تقول البحوث؟</h3>
+<p>تتكرر النتائج نفسها في الدراسات التي تتناول الثقة والرفاه المدرسي والقيادة: يسهم مديرو المدارس في تشكيل بيئة العمل من خلال <span class="hl">قراراتهم وممارساتهم وأولوياتهم اليومية</span>.</p>
+<div class="vs">
+<div class="card good">${ic('seed')}<h4>بيئة عمل منتجة</h4><p>تدعم جودة التدريس، والعلاقات الإيجابية، والتحسين المستدام.</p></div>
+<div class="mid">مقابل</div>
+<div class="card bad">${ic('x')}<h4>بيئة عمل ضعيفة</h4><p>حتى وإن بدت الأنظمة المعمول بها قوية على الورق، فإنها تقوّض التعلّم بمرور الوقت.</p></div>
+</div>
+${note('<b>لماذا تبدأ الحقيبة من هنا؟</b>صُممت لمساعدة مديري المدارس على أن يكونوا أكثر وعيًا وتعمّدًا في تشكيل بيئة العمل داخل مدارسهم، ولا سيما فيما يتعلق بالثقة والرفاه المدرسي والانفتاح على التعلّم.')}
+${src(V1)}
+`);
+
+add('v1-2',1,'رفاه منسوبي المدرسة',`
+<span class="chip">${ic('heart')}الرفاه المدرسي</span>
+<h2>الرفاه ليس مجرد شعور بالراحة</h2>
+<p class="lead">يُساء أحيانًا فهم الرفاه على أنه يقتصر على الشعور بالراحة أو السعادة، لكن البحوث تكشف عن أبعاد أكثر أهمية بكثير.</p>
+<h3>${ic('link')}حلقة وصل بين القيادة والتعلّم</h3>
+${chain(['السلوك القيادي','رفاه المعلمين','المناخ الصفي','مخرجات تعلّم الطلاب'])}
+<p>من منظور المنظمة، لا يُعد الرفاه عنصرًا إضافيًا، بل يمثل حلقة وصل بين السلوك القيادي والمناخ الصفي، بما يسهم في نهاية المطاف في دعم مخرجات تعلّم الطلاب.</p>
+<h3>${ic('eye')}فيمَ يؤثر رفاه المعلمين؟</h3>
+${grid([card('people','العلاقات','طبيعة علاقاتهم بالطلاب.'),card('clip','إدارة الصف','كيفية إدارتهم للصفوف الدراسية.'),card('shield','الصمود','قدرتهم على الصمود في مواجهة الضغوط.'),card('flag','البقاء في المهنة','مدى احتمال استمرارهم في مهنة التعليم.')])}
+<p>وبعبارة أخرى: <span class="hl">يؤثر رفاههم في جودة التدريس واستمرارية مستواه</span>.</p>
+<h3>${ic('star')}الكفاءة الذاتية</h3>
+<p>تُظهر الأدلة أنه عندما يشعر المعلمون بالدعم والتقدير، يرتفع لديهم مستوى <b>الكفاءة الذاتية</b>، أي إيمانهم بقدرتهم على إحداث أثر وإحداث فرق. وينعكس ذلك على:</p>
+${chain(['الدعم والتقدير','كفاءة ذاتية أعلى','هدوء أمام التحديات · تجربة منهجيات جديدة · دعم عاطفي للطلاب'])}
+<h3>${ic('hand')}من منظور عملي: ركّز على ما تستطيع التأثير فيه</h3>
+<p>يتناول البرنامج الرفاه من خلال جوانب عملية، ويطلب من مديري المدارس التركيز على الجوانب التي يمكنهم التأثير فيها فعليًا:</p>
+${grid([flip('clip','أعباء العمل','حجم العمل المطلوب من منسوبي المدرسة وكيفية إدارته.'),flip('star','التقدير','شعور المعلمين بأن جهدهم مرئي ومقدَّر.'),flip('mega','التعبير عن الرأي','إتاحة الفرصة لمنسوبي المدرسة للتعبير عن آرائهم.'),flip('shield','الأمان النفسي','الشعور بالقدرة على التحدث بصراحة دون خشية العواقب.')])}
+${src(V1)}
+`);
+
+add('v1-3',1,'الأمان النفسي',`
+<span class="chip">${ic('shield')}الأمان النفسي</span>
+<h2>أن تقول ما تراه دون خوف</h2>
+<p class="lead">يشير الأمان النفسي إلى مدى شعور منسوبي المدرسة بقدرتهم على التعبير عن آرائهم بصراحة، وطرح مخاوفهم، والاعتراف بالأخطاء، ومناقشة الأفكار وتحديها <span class="hl">دون خشية من التعرض لعواقب سلبية</span>.</p>
+<h3>${ic('eye')}قارن بين مدرستين</h3>
+${tabs([
+['أمان نفسي مرتفع',`<p>${ic('check')} يُنظر إلى <b>الاختلاف في الرأي</b> بوصفه جزءًا طبيعيًا ومنتجًا من عملية التعلّم.</p><p>${ic('check')} هو وسيلة للعمل معًا من أجل تحقيق أكبر قدر ممكن من الفاعلية لما فيه مصلحة الطلاب.</p>`],
+['أمان نفسي منخفض',`<p>${ic('x')} كثيرًا ما يلتزم الأفراد <b>الصمت</b>.</p><p>${ic('x')} حتى عندما يدركون أن بعض الممارسات لا تحقق النتائج المرجوة.</p>`]
+])}
+<h3>${ic('hand')}كيف يُبنى؟</h3>
+<p>تُظهر البحوث المتعلقة بالثقة أن الأمان النفسي يُبنى من خلال سلوكيات مديري المدارس:</p>
+${grid([card('eye','الشفافية','','k1'),card('cycle','الاتساق','','k2'),card('heart','الاحترام','','k3'),card('bulb','الانفتاح','','k4')])}
+${note('<b>المحك الحقيقي</b>لا يتحقق الأمان النفسي بمجرد الإعلان عن مجموعة من القيم، بل يتشكل من خلال كيفية استجابة مديري المدارس عند طرح منسوبي المدرسة مخاوفهم أو وقوعهم في أخطاء.')}
+<h3>${ic('search')}لماذا يهم القائد تحديدًا؟</h3>
+<p>لأن التحسين يعتمد على توافر معلومات دقيقة:</p>
+<div class="bad">${chain(['لا يشعر المنسوبون بالأمان','لا يعبّرون بصراحة','لا تصل الصورة الكاملة للقائد','قرارات غير سليمة'])}</div>
+${quote('سؤال للتأمل من البرنامج','كيف يمكن أن تسهم تصرفاتك، ولا سيما في المواقف الصعبة، في تعزيز الأمان النفسي أو تقويضه على مستوى المدرسة بأكملها؟')}
+${src(V1)}
+`);
+
+add('v1-4',1,'الانفتاح على التعلّم',`
+<span class="chip">${ic('bulb')}القائد نموذجًا</span>
+<h2>الانفتاح على التعلّم</h2>
+<p class="lead">مفهوم يرتبط غالبًا بأعمال <b>فيفيان روبنسون</b>، أستاذة التربية من نيوزيلندا، وإن كان لا يقتصر على أعمالها وحدها. ويتعلق بالكيفية التي يتعامل بها مديرو المدارس مع حالات عدم اليقين، ومع مناقشة الآخرين لأفكارهم وتحديها، ومع تقديم الملاحظات وتلقيها.</p>
+<div class="vs">
+<div class="card bad">${ic('x')}<h4>رأيي حقيقة ثابتة</h4><p>لا مجال لمراجعته.</p></div>
+<div class="mid">←</div>
+<div class="card good">${ic('search')}<h4>رأيي افتراض قابل للفحص والمراجعة</h4><p>هذا هو جوهر المفهوم: الاستعداد للتعامل مع الآراء الشخصية بوصفها افتراضات.</p></div>
+</div>
+<h3>${ic('ear')}ماذا يفعل القائد المنفتح على التعلّم؟</h3>
+${chain(['يوضح طريقة تفكيره','يطرح أسئلة نابعة من رغبة حقيقية في الفهم','ينصت دون موقف دفاعي'])}
+<p>تُظهر البحوث أنه عندما يُظهر مديرو المدارس الفضول والرغبة في التعلّم بهذه الطرق، يصبح منسوبو المدرسة <span class="hl">أكثر استعدادًا للمشاركة بصراحة في جهود التحسين</span>.</p>
+${note('<b>تنبيه مهم</b>لا يعني ذلك خفض سقف التوقعات أو تجنب المساءلة. بل يمكّن الانفتاح على التعلّم مديري المدارس من الحفاظ على معايير عالية، مع إدراك أن الإجابات والحلول لا يمكن أن تكون جميعها لدى شخص واحد.')}
+<h3>${ic('chat')}ثلاثة مبادئ للحوارات المنفتحة على التعلّم</h3>
+${grid([flip('search','تعزيز صدق المعلومات','عمليًا: الشفافية في عرض الأدلة.'),flip('heart','الحفاظ على الاحترام','عمليًا: إتاحة فرصة حقيقية لطرح وجهات نظر بديلة.'),flip('hand','بناء الالتزام المشترك','عمليًا: إشراك المنسوبين في حل المشكلات بدلًا من تقديم حلول جاهزة لهم.')])}
+<p>تُعد هذه السلوكيات أساسية في المنظمات التي تسعى إلى التعلّم والتكيف على نحو مستدام. ${go('olc-1','التفاصيل الكاملة في دليل الحوارات')}</p>
+${src(V1)}
+`);
+
+add('v1-5',1,'مشاركة أولياء الأمور',`
+<span class="chip">${ic('people')}أولياء الأمور</span>
+<h2>مشاركة أولياء الأمور مسألة قيادية</h2>
+<p class="lead">لأن جودة العلاقة بين المدرسة وأسر الطلاب تعكس قيم المدرسة وأولوياتها، ويمكن أن يكون لها أثر كبير في كلٍّ من المدرسة وطلابها.</p>
+<h3>${ic('scale')}الأكثر ليس بالضرورة أفضل</h3>
+<p>توضح البحوث بجلاء أن زيادة مشاركة أولياء الأمور لا تعني بالضرورة نتائج أفضل؛ فالأهم هو <b>الكيفية</b>. وتميّز <b>جين جودال</b> و<b>مؤسسة الوقف التعليمي (EEF)</b> بوضوح بين أمرين:</p>
+<figure>
+<svg class="ill" viewBox="0 0 640 230" role="img" aria-label="المدرسة تتواصل مع أولياء الأمور بسهم صغير، بينما المشاركة في التعلم في المنزل لها أثر أكبر بسهم كبير نحو التعلم">
+<g filter="url(#rough)">
+<rect x="430" y="40" width="180" height="120" rx="14" fill="var(--t2)" stroke="var(--t)" stroke-width="3"/>
+<rect x="30" y="40" width="180" height="120" rx="14" fill="var(--o2)" stroke="var(--o)" stroke-width="3"/>
+<path d="M425 85C360 70 290 70 222 85" class="sk"/><path d="M236 74 220 86 236 96" class="sk"/>
+<path d="M120 165C140 200 300 215 320 215" stroke="var(--o)" stroke-width="9" fill="none" stroke-linecap="round"/>
+</g>
+<text x="520" y="92" text-anchor="middle" font-size="20">المدرسة</text>
+<text x="520" y="124" text-anchor="middle" font-size="14">فعاليات · وسائل تواصل</text>
+<text x="120" y="92" text-anchor="middle" font-size="20">المنزل</text>
+<text x="120" y="124" text-anchor="middle" font-size="14">المشاركة في تعلّم الأبناء</text>
+<text x="325" y="62" text-anchor="middle" font-size="15">تواصل المدرسة مع الأسر</text>
+<text x="420" y="215" text-anchor="middle" font-size="17">أثر أكبر بكثير في مخرجات التعلّم</text>
+</svg>
+</figure>
+<h3>${ic('key')}مفتاح الجودة بيد القيادة</h3>
+<p>تُظهر الدراسات أن جودة مشاركة أولياء الأمور ترتبط بدرجة أكبر <span class="hl">بالقيادة المدرسية منها باستعداد أولياء الأمور أنفسهم</span>. فمديرو المدارس يؤدون دورًا رئيسيًا في تحديد ما إذا كانت سبل المشاركة:</p>
+${grid([card('people','شاملة','','k1'),card('key','متاحة للجميع','','k2'),card('target','متمحورة حول التعلّم','بدلًا من الاقتصار على استيفاء متطلبات المدرسة أو الجوانب الاجتماعية البحتة.','k3')])}
+<div class="vs">
+<div class="card bad">${ic('x')}<h4>مشاركة غير مصممة جيدًا</h4><p>مثل المتابعة المفرطة للواجبات المنزلية: تزيد الضغوط على الطلاب وأسرهم، وتثقل كاهلهم بمهام تحاكي ما يُنفَّذ داخل المدرسة.</p></div>
+<div class="mid">بدلًا من ذلك</div>
+<div class="card good">${ic('hand')}<h4>شراكة ودعم</h4><p>بناء شراكة مع أولياء الأمور ودعمهم في تهيئة الظروف المناسبة لتعلّم أبنائهم.</p></div>
+</div>
+<h3>${ic('q')}أسئلة يطرحها القائد على نفسه</h3>
+${ul(['ما نوع المشاركة التي أعززها؟','إلى أي مدى أصل إلى مختلف أصوات أولياء الأمور؟','كيف يمكن للتواصل أن يدعم التعلّم بدلًا من أن يشكّل عبئًا عليهم؟'])}
+${src(V1)}
+`);
+
+add('v1-6',1,'التواصل مع أولياء الأمور',`
+<span class="chip">${ic('mega')}التواصل</span>
+<h2>تواصل هادف، لا بالضرورة متكرر</h2>
+<p class="lead">يكون التواصل مع أولياء الأمور فعّالًا عندما يكون هادفًا. وتُظهر البحوث أنه يحقق أكبر قدر من الفاعلية عندما يكون:</p>
+${grid([flip('eye','واضحًا','رسالة مفهومة لا لبس فيها.'),flip('key','متاحًا','يصل إلى الأسر على اختلاف ظروفها.'),flip('target','متمحورًا حول التعلّم','يساعد أولياء الأمور على فهم كيف يحدث التعلّم.'),flip('cycle','قائمًا على التفاعل المتبادل','حوار في اتجاهين، لا إرسال في اتجاه واحد.')])}
+<p>ويعني ذلك أيضًا تكييف أساليب التواصل بما يتناسب مع <b>احتياجات الأسر ولغاتها وظروفها المختلفة</b>، بدلًا من الاعتماد على أسلوب واحد للتواصل مع الجميع، ولا سيما في المجتمعات المدرسية المتنوعة.</p>
+<h3>${ic('cycle')}دورة التواصل المدروس</h3>
+${chain(['التخطيط بعناية','التنفيذ','المراجعة','التقييم المستمر'])}
+<p>يؤدي مديرو المدارس دورًا محوريًا في ضمان أن تكون استراتيجيات التواصل <span class="hl">مدروسة وهادفة، لا مجرد استجابة آنية للمواقف</span>.</p>
+${note('<b>الأهم</b>التواصل وحده لا يكفي؛ بل ينبغي أن يساعد أولياء الأمور على فهم كيفية حدوث التعلّم، والممارسات التي تسهم فعليًا في دعم تعلّم أبنائهم.')}
+<h3>${ic('clip')}مراجعة نقدية لممارسات التواصل</h3>
+<p>يدعو البرنامج مديري المدارس إلى إخضاع ممارسات التواصل لديهم لمراجعة نقدية. يمكن استخدام هذا القالب في الجلسة:</p>
+${grid([card('check','ممارسات تحقق قيمة حقيقية','نستمر فيها.','k1'),card('gear','ممارسات تحتاج إلى إعادة تصميم','نعدّلها لتتمحور حول التعلّم.','k2'),card('x','ممارسات يجب إيقافها','لا تضيف قيمة أو تشكّل عبئًا.','k4')])}
+<p class="tiny">القالب صياغة مقترحة لتطبيق الفكرة، والأعمدة الثلاثة مأخوذة من نص الفيديو: ما يحقق قيمة، وما يحتاج إلى إيقاف أو إعادة تصميم.</p>
+${src(V1)}
+`);
+
+add('v1-7',1,'الرسالة الختامية',`
+<span class="chip">${ic('link')}الرسالة الأهم</span>
+<h2>قيادة المنظمة تقوم في جوهرها على العلاقات</h2>
+<figure>
+<svg class="ill" viewBox="0 0 640 360" role="img" aria-label="مثلث علاقات يربط القادة والمنسوبين والمعلمين والطلاب والمدرسة والأسر وفي وسطه التعلّم">
+<g filter="url(#rough)">
+<path d="M320 60 110 300H530Z" fill="none" class="sk" stroke-dasharray="10 8"/>
+<circle cx="320" cy="200" r="62" fill="var(--y)" stroke="var(--line)" stroke-width="2.6"/>
+<ellipse cx="320" cy="60" rx="120" ry="40" fill="var(--t2)" stroke="var(--t)" stroke-width="3"/>
+<ellipse cx="120" cy="300" rx="115" ry="40" fill="var(--o2)" stroke="var(--o)" stroke-width="3"/>
+<ellipse cx="520" cy="300" rx="115" ry="40" fill="var(--p2)" stroke="var(--p)" stroke-width="3"/>
+</g>
+<text x="320" y="208" text-anchor="middle" font-size="24">التعلّم</text>
+<text x="320" y="66" text-anchor="middle" font-size="17">القادة ⟷ منسوبو المدرسة</text>
+<text x="120" y="306" text-anchor="middle" font-size="17">المعلمون ⟷ الطلاب</text>
+<text x="520" y="306" text-anchor="middle" font-size="17">المدرسة ⟷ أسر الطلاب</text>
+</svg>
+<figcaption>العلاقات هي اللبنات الأساسية التي يقوم عليها التعلّم، والعلاقة مع الأسر «أمر بالغ الأهمية».</figcaption>
+</figure>
+<h3>${ic('hand')}كيف يشكّل القائد بيئة العمل يوميًا؟</h3>
+${grid([card('ear','كيف ينصت للآخرين','','k1'),card('chat','كيف يستجيب عند مناقشة أفكاره وتحديها','','k2'),card('heart','مدى إعطائه الأولوية للرفاه','','k3'),card('shield','الكيفية التي يبني بها الثقة','','k4')])}
+<p>لا تنشأ بيئة العمل المنتجة من تلقاء نفسها، بل <span class="hl">تُبنى بصورة مقصودة</span> من خلال الانفتاح والاحترام والتركيز على التعلّم على جميع مستويات المنظمة.</p>
+${note('<b>إلى المدرب المركزي</b>ادعُ مديري المدارس إلى التأمل بعمق في دورهم في تهيئة الظروف التي تمكّن منسوبي المدرسة والطلاب وأولياء الأمور من الازدهار والتحسن معًا.')}
+${src(V1)}
+`);
+
+/* ============ PART 2 ============ */
+add('v2-0',2,'إدارة الأداء: خريطة اليوم التدريبي',`
+<h2>إدارة الأداء وتقويم المعلمين</h2>
+<p class="lead">الفيديو لا يستعرض جدول أعمال التدريب، بل يدعم المدربين المركزيين في فهم <span class="hl">قاعدة الأدلة البحثية</span> التي يستند إليها تصميم اليوم التدريبي، وأبرز الرسائل البحثية التي يُراد للمشاركين التعرف عليها بنهاية البرنامج.</p>
+<p>يستند البرنامج إلى قاعدة من البحوث الدولية حول تقويم أداء المعلمين وقيادة عمليات تقويم أدائهم، وعلاقة ذلك بالنمو المهني. والتركيز على <b>الغرض</b> و<b>الأدلة</b> وعلاقتهما ببيئة العمل والحوارات المهنية، لا على الأنظمة والإجراءات وحدها.</p>
+<h3>${ic('flag')}مسار اليوم التدريبي كما يصفه الفيديو</h3>
+${steps([['التمهل والتأمل في الغرض','من تقويم الأداء أو إدارة الأداء، وما يرتبط بكلٍّ منهما.'],['التقويم الذي يركز على التطوير','لماذا تحقق النُّهُج التطويرية الأثر الأكبر في جودة التدريس.'],['أربعة مبادئ مستندة إلى البحوث','لتقويم الأداء الفعّال، مع دراسة حالة واقعية.'],['دور الشواهد والأدلة','لا يكفي مصدر واحد لإصدار أحكام عادلة.'],['حوارات تقويم الأداء المهنية','نموذج روبنسون للحوارات المنفتحة على التعلّم، مع محاكاة وتدريب.']])}
+${note('<b>لماذا يحتاج الميسّر إلى هذا؟</b>لتكون لديه معرفة راسخة بقاعدة الأدلة البحثية تمكّنه من تقديم الأنشطة بثقة، والتعامل مع ما قد يثيره المشاركون من تساؤلات أو تحفظات، وضمان بقاء اليوم التدريبي متمحورًا حول أهدافه الأساسية.')}
+${src(V2)}
+`);
+
+add('v2-1',2,'الغرض من تقويم الأداء',`
+<span class="chip">${ic('scale')}الغرض أولًا</span>
+<h2>غرضان مشروعان… وخطر هيمنة أحدهما</h2>
+<p class="lead">تصورات القادة بشأن الغرض من تقويم الأداء تؤثر بصورة جوهرية في كيفية تطبيقه في ممارساتهم.</p>
+<p>تُظهر مراجعات منظمة التعاون الاقتصادي والتنمية (OECD) وغيرها من الدراسات اتساقًا كبيرًا: هناك <b>غرضان رئيسيان</b> لتقويم الأداء في المدارس.</p>
+<div class="bal" id="balBox">
+<svg class="ill" viewBox="0 0 600 190" role="img" aria-label="ميزان يميل بين التطوير المهني والمساءلة">
+<g filter="url(#rough)"><path d="M300 70V175M240 178H360" class="sk"/></g>
+<g id="beam">
+<path d="M90 70H510" class="sk"/>
+<path d="M120 70 85 130H155Z" fill="var(--t2)" stroke="var(--t)" stroke-width="3"/>
+<path d="M480 70 445 130H515Z" fill="var(--o2)" stroke="var(--o)" stroke-width="3"/>
+<text x="480" y="155" text-anchor="middle" font-size="16">التعلّم والتحسين المهني</text>
+<text x="120" y="155" text-anchor="middle" font-size="16">القرارات المؤسسية والمساءلة</text>
+</g>
+<circle cx="300" cy="70" r="8" fill="var(--o)"/>
+</svg>
+<label for="bal" class="tiny">حرّك المؤشر لترى ماذا يحدث عندما يميل النظام نحو أحد الغرضين:</label>
+<input type="range" id="bal" min="0" max="100" value="50">
+<div class="lbls"><span>نحو التطوير</span><span>نحو المساءلة</span></div>
+<div class="out" id="balOut"></div>
+</div>
+${grid([card('seed','الغرض الأول','دعم التعلّم المهني والتحسين المهني.','k1'),card('clip','الغرض الثاني','الاسترشاد به عند اتخاذ القرارات المؤسسية.','k2')],'g2')}
+${note('<b>أين تكمن المشكلة؟</b>لا تكمن في وجود الغرضين معًا، بل تظهر عندما يجتمعان ضمن نظام واحد؛ إذ غالبًا ما تصبح المساءلة هي الغرض المهيمن. عندها قد يتحول التقويم إلى عملية إجرائية، أو يشعر المعلمون بأنه يرتبط بالمحاسبة والعواقب أكثر من التطوير، وهو ما قد يقوّض دوره في دعم تطوير التدريس.')}
+<p>لذلك صُمم اليوم التدريبي عن قصد <span class="hl">للكشف عن هذه الافتراضات ومناقشتها في مرحلة مبكرة</span>، بحيث يصبح الغرض واضحًا وصريحًا، ويظل محورًا للتركيز بما يحقق أثرًا مستدامًا. ${go('oe-1','قارن بالغرضين الختامي والتكويني في ورقة OECD')}</p>
+${src(V2)}
+`);
+
+add('v2-2',2,'التقويم الذي يركز على التطوير',`
+<span class="chip">${ic('seed')}التطوير</span>
+<h2>حين يتقدم التعلّم على إصدار الحكم</h2>
+<p class="lead">تتباين الأدبيات إلى حد كبير في تناول تقويم الأداء وإدارة الأداء، بل وحتى في المصطلحات. لكن الأدلة تتفق بصورة لافتة في نقطة واحدة:</p>
+${quote('خلاصة الأدلة البحثية كما يعرضها الفيديو','الأنظمة التي تعطي الأولوية للتعلّم بدلًا من الحكم على جودة الأداء تسهم في زيادة انخراط المعلمين، وتحسين جودة الملاحظات المقدمة لهم، وتؤدي بمرور الوقت إلى تغييرات أقوى في الممارسات التدريسية.')}
+${grid([card('people','انخراط أكبر','للمعلمين في العملية.','k1'),card('chat','ملاحظات أجود','تُقدَّم للمعلمين.','k2'),card('chart','تغييرات أقوى','في الممارسات التدريسية بمرور الوقت.','k3')])}
+<figure>
+<svg class="ill" viewBox="0 0 640 260" role="img" aria-label="مقارنة بين خط ينتظر تدني الأداء ثم يتدخل، وخط تحسين مستمر">
+<g filter="url(#rough)">
+<path d="M600 230H40M600 230V30" class="sk"/>
+<path d="M590 150C520 150 470 152 420 160 370 168 340 200 300 205 270 208 250 160 220 150 170 140 100 145 50 145" fill="none" stroke="var(--r)" stroke-width="3.5" stroke-dasharray="9 7"/>
+<path d="M590 200C520 185 440 160 360 130 280 100 180 75 50 55" fill="none" stroke="var(--t)" stroke-width="4"/>
+</g>
+<text x="300" y="242" text-anchor="middle" font-size="15" style="fill:var(--r)">انتظار تدني الأداء ثم التدخل</text>
+<text x="150" y="48" text-anchor="middle" font-size="16" style="fill:var(--t)">تحسين مستمر جزء من الحياة المهنية</text>
+<text x="575" y="250" text-anchor="end" font-size="13" style="fill:var(--mut)">الزمن ←</text>
+</svg>
+<figcaption>رسم مفاهيمي توضيحي، وليس بيانات.</figcaption>
+</figure>
+${note('<b>وهذا لا يعني التخفيف من الصرامة</b>فلا تزال هناك حاجة إلى إجراء الحوارات الصعبة والتعامل مع حالات الأداء المنخفض. لكن الأمر يتعلق أساسًا بجعل التحسين المهني ممارسة طبيعية ومستدامة، أي أن يصبح التحسين عملية مستمرة وجزءًا من الحياة المهنية للمعلمين.')}
+${src(V2)}
+`);
+
+add('v2-3',2,'المبادئ الأربعة لتقويم الأداء الفعّال',`
+<span class="chip">${ic('key')}أربعة مبادئ</span>
+<h2>أربعة مبادئ مستندة إلى البحوث</h2>
+<p class="lead">استُندت هذه المبادئ إلى الممارسات الدولية لأنها تركز تحديدًا على <span class="hl">الظروف التي تحدد ما إذا كان تقويم الأداء سيؤدي إلى التحسين أم لا</span>، وتساعد على إبعاده عن النهج الذي تحركه متطلبات الامتثال.</p>
+${grid([flip('people','١. إشراك المعلمين','إشراك المعلمين في عملية التقويم نفسها، لا أن يُجرى التقويم عليهم.'),flip('chat','٢. لغة مشتركة','بناء لغة مشتركة على مستوى المدرسة حول ما يعنيه التدريس الجيد.'),flip('mega','٣. صوت المعلم','إتاحة الفرصة للمعلمين للتعبير عن وجهات نظرهم بشأن عملية التقويم أو تطورهم المهني، وطرح أي مخاوف لديهم.'),flip('scale','٤. العدالة والمصداقية','في كيفية تنفيذ عملية التقويم وفي الأدلة المستخدمة فيها، بما يعزز ثقة جميع الأطراف المعنية في نظام التقويم.')])}
+<h3>${ic('search')}دراسة الحالة في الجلسة</h3>
+<p>صُممت دراسة حالة خصيصًا لمساعدة القادة المشاركين على فهم كيفية تهيئة هذه الظروف في سياق واقعي.</p>
+${note('<b>نصيحة للميسّر</b>وظّف دراسة الحالة لمساعدة المشاركين على <u>تشخيص</u> مدى تجسّد هذه المبادئ في الممارسة العملية، بدلًا من إصدار حكم على نموذج واحد لتطبيقها.')}
+<p class="tiny">للاستزادة: تؤكد ورقة OECD أيضًا إشراك المعلمين في كل مراحل التقويم وضمان عدالته ومصداقيته. ${go('oe-12','متى يكون التقويم أكثر فاعلية؟')}</p>
+${src(V2)}
+`);
+
+add('v2-4',2,'الشواهد والأدلة',`
+<span class="chip">${ic('search')}الشواهد</span>
+<h2>لا يكفي مصدر واحد لصورة كاملة</h2>
+<p class="lead">ينصبّ التركيز على أنه <span class="hl">لا يمكن لمصدر واحد من الشواهد والأدلة أن يقدم صورة كاملة ودقيقة</span> عن جودة تدريس المعلم بما يكفي لإصدار أحكام عادلة بشأن أدائه.</p>
+<p>تتناول الجلسة دور الشواهد بما يتناسب مع المعارف أو الفهم السابق الذي يُرجَّح أن يكون لدى المشاركين، وتستعرض بإيجاز مصادر الشواهد المتاحة في المدارس، وكيف يسهم كل مصدر في تكوين فهم أشمل لممارسات المعلم.</p>
+<figure>
+<svg class="ill" viewBox="0 0 640 300" role="img" aria-label="قطع فسيفساء من مصادر متعددة تكوّن صورة المعلم">
+<g filter="url(#rough)">
+<path d="M170 40H320V140H170Z" fill="var(--t2)" stroke="var(--t)" stroke-width="3"/>
+<path d="M320 40H470V120H320Z" fill="var(--o2)" stroke="var(--o)" stroke-width="3"/>
+<path d="M170 140H280V260H170Z" fill="var(--p2)" stroke="var(--p)" stroke-width="3"/>
+<path d="M280 140H470V200H280Z" fill="var(--r2)" stroke="var(--r)" stroke-width="3"/>
+<path d="M320 120H470V140H320Z" fill="var(--soft)" class="sk"/>
+<path d="M280 200H470V260H280Z" fill="var(--y)" class="sk"/>
+</g>
+<g font-size="15" text-anchor="middle">
+<text x="245" y="95">الملاحظة الصفية</text>
+<text x="395" y="86">ملف الإنجاز</text>
+<text x="225" y="205">مقابلة المعلم</text>
+<text x="375" y="176">نتائج الطلاب</text>
+<text x="375" y="236">آراء الطلاب والأسر</text>
+</g>
+<text x="555" y="150" text-anchor="middle" font-size="18">صورة</text>
+<text x="555" y="175" text-anchor="middle" font-size="18">أشمل</text>
+<path d="M480 150H515" class="sk"/>
+</svg>
+<figcaption>أمثلة المصادر في الرسم مأخوذة من أدوات جمع الأدلة في ورقة OECD.</figcaption>
+</figure>
+${chain(['مصادر متنوعة من الشواهد','فهم موثوق وعادل ودقيق لأداء المعلم','أحكام يمكن الاستناد إليها'])}
+<h3>${ic('shield')}وما الأثر في الحوار؟</h3>
+<p>يتيح ذلك للقادة إجراء حوارات مع المعلمين <b>بثقة</b>، بما يحقق <b>المبدأ الرابع</b> (العدالة والمصداقية) ويعزز ثقة المعلمين في عملية التقويم، ويطمئن المشارك أيضًا، بوصفه قائدًا، إلى سلامة الأحكام التي يصدرها. ${go('oe-4','أدوات جمع الأدلة بالتفصيل')}</p>
+${src(V2)}
+`);
+
+add('v2-5',2,'حوارات تقويم الأداء',`
+<span class="chip">${ic('chat')}الحوارات المهنية</span>
+<h2>الحوار هو ما يتوقف عليه نجاح النظام أو إخفاقه</h2>
+<p class="lead">تشير البحوث إلى أن الحوارات المهنية هي التي يتوقف عليها نجاح نظام تقويم الأداء أو إخفاقه؛ ففي جوهره، يقوم تقويم الأداء على <span class="hl">الممارسات القائمة على العلاقات المهنية</span>.</p>
+<div class="vs">
+<div class="card good">${ic('clip')}<h4>إطار تقويم محكم التصميم</h4><p>معايير، أدوات، إجراءات.</p></div>
+<div class="mid">+</div>
+<div class="card good">${ic('chat')}<h4>قائد واثق ماهر في الحوار</h4><p>يتحدث بصراحة عن ممارسات المعلمين.</p></div>
+</div>
+${note('<b>ما نعرفه</b>كثير من القادة لا يشعرون بالثقة الكافية عند إجراء هذه الحوارات، وقد تكون غير مريحة لهم. وأي إطار لتقويم الأداء، مهما كان محكم التصميم، قد يفشل إذا افتقر القادة إلى الثقة أو المهارة اللازمة للحديث بصراحة عن ممارسات المعلمين.')}
+<h3>${ic('hand')}ماذا يقدّم اليوم التدريبي؟</h3>
+${steps([['إطار منظَّم','يستند بدرجة كبيرة إلى بحوث روبنسون، ويساعد القادة على التعامل مع حوارات قد تثير لديهم القلق، ويخفف من توترهم تجاهها.'],['محاكاة وتدريب','فرصة لمحاكاة هذه الحوارات خلال اليوم، لاكتساب المهارات وتطويرها.'],['تطبيق بثقة','نقل ما تدرّبوا عليه إلى مدارسهم بثقة أكبر.']])}
+${src(V2)}
+`);
+
+add('v2-6',2,'نموذج روبنسون',`
+<span class="chip">${ic('bulb')}روبنسون</span>
+<h2>نهج وطريقة تفكير، لا نصٌّ يُتلى</h2>
+<p class="lead">بدأ هذا الجزء بنموذج روبنسون لأنه يساعد على ضمان ألا تتحول الحوارات إلى مجرد <span class="x">نص محدد يتبعه القائد</span>، بل أن تقوم على نهج وطريقة تفكير يتبناهما في إدارة الحوار.</p>
+${chain(['الحوار انطلاقًا من هذا النهج','تقلّ النزعة الدفاعية لدى المعلم','يتمكن القائد من التأثير في الممارسات التي يريد مناقشتها'])}
+<h3>${ic('key')}ثلاثة مبادئ في جوهر النموذج</h3>
+${grid([flip('search','الصدق','أن تدرك أن وجهة نظرك ليست سوى افتراض قابل للنقاش، وليست الحقيقة الوحيدة. ومن المهم أيضًا الاستماع إلى رؤية المعلم للموقف.'),flip('heart','الاحترام','افتراض أن الطرف الآخر يتمتع بالكفاءة وحسن النية.'),flip('hand','الالتزام','الالتزام بالمسؤولية المشتركة عن تحسين الممارسة، بحيث يكون هذا هو الهدف الذي تسعى إليه من خلال الحوار.')])}
+<p>وتشير البحوث إلى أن إجراء الحوار بهذه الطريقة يجعله <span class="hl">أكثر احتمالًا لأن يؤدي إلى النتائج المحسّنة</span> التي يسعى القائد إلى تحقيقها. ${go('olc-0','اقرأ الدليل المترجم كاملًا')}</p>
+${src(V2)}
+`);
+
+add('v2-7',2,'رسائل للمدرب المركزي',`
+<span class="chip">${ic('star')}الاستعداد للتقديم</span>
+<h2>ما الذي يركز عليه المدرب المركزي؟</h2>
+${quote('كيت باري','معظم القادة قد يجدون هذه الحوارات صعبة بطبيعتها، ولهذا تحديدًا نطلق عليها «الحوارات الصعبة».')}
+<p>إذا تمكن المدرب الخبير من تهيئة الظروف المناسبة خلال الجلسة، فسيساعد ذلك القادة على:</p>
+${chain(['الشعور بالأمان عند مناقشة مخاوفهم','تجربة محاكاة الحوارات','التدرب على تنظيمها','تطبيقها في مدارسهم بثقة أكبر'])}
+${note('<b>الفكرة الجامعة</b>إدارة الأداء هي في جوهرها ممارسة قيادية قائمة على العلاقات المهنية، وليست مجرد تطبيق للسياسات. ويدعو اليوم التدريبي القادة إلى إعادة النظر فيها بوصفها أداة لدعم التعلّم وبناء الثقة وتحقيق التحسين في المدارس.')}
+<p>ستتضح هذه الفكرة من خلال أنشطة التأمل والأنشطة الأخرى التي تتيح للقادة تحليل ممارساتهم والتفكير في تطبيق ما تعلّموه. ويحتاج المدربون إلى فهم جيد لقاعدة الأدلة، بما يمكّنهم من <b>طرح هذا التحدي أمام المشاركين بمصداقية، مع مراعاة احتياجاتهم</b> في الوقت نفسه.</p>
+<h3>${ic('target')}مع ماذا يغادر المشاركون؟</h3>
+<p>ليس الهدف أن يغادروا وفي أيديهم <span class="x">نظام مثالي جاهز للتطبيق</span>، بل:</p>
+${grid([card('target','فهم أوضح','للغرض من نظام إدارة الأداء.','k1'),card('scale','ثقة أكبر','في أحكامهم المهنية.','k2'),card('chat','قدرة أكبر','على قيادة الحوارات التطويرية بثقة.','k3')])}
+${src(V2)}
+`);
+/* ============ PART 3: OLC guide (full translation) ============ */
+add('olc-0',3,'لماذا تهم الحوارات المنفتحة على التعلّم؟',`
+<span class="chip">${ic('doc')}ترجمة كاملة للدليل</span>
+<h2>الحوارات المنفتحة على التعلّم</h2>
+<p class="lead">دليل لقادة المدارس وقادة المجموعات المدرسية (Trusts)</p>
+<h3>${ic('q')}لماذا يهم ذلك؟</h3>
+<p>يشهد التطوير المهني في المدارس عالية الأداء تحولًا: من تطوير مهني مستمر قائم على المعاملات إلى <span class="hl">حوار تطويري</span>. وتقدم الحوارات المنفتحة على التعلّم، المستندة إلى أعمال فيفيان روبنسون، إطارًا قائمًا على البحث ومتمحورًا حول الثقة لحوار مهني منتج. وهي أكثر من مجرد أسلوب؛ إذ تمثل تحولًا في الثقافة المؤسسية: من الامتثال إلى الاستقصاء، ومن إدارة الأداء إلى النمو المهني.</p>
+<figure>
+<svg class="ill" viewBox="0 0 640 250" role="img" aria-label="ثلاثة أسهم تحول: من التطوير القائم على المعاملات إلى الحوار التطويري، من الامتثال إلى الاستقصاء، من إدارة الأداء إلى النمو المهني">
+<g filter="url(#rough)">
+<rect x="380" y="20" width="230" height="56" rx="26" fill="var(--soft)" class="sk"/>
+<rect x="380" y="97" width="230" height="56" rx="26" fill="var(--soft)" class="sk"/>
+<rect x="380" y="174" width="230" height="56" rx="26" fill="var(--soft)" class="sk"/>
+<rect x="30" y="20" width="230" height="56" rx="26" fill="var(--p2)" stroke="var(--p)" stroke-width="3"/>
+<rect x="30" y="97" width="230" height="56" rx="26" fill="var(--p2)" stroke="var(--p)" stroke-width="3"/>
+<rect x="30" y="174" width="230" height="56" rx="26" fill="var(--p2)" stroke="var(--p)" stroke-width="3"/>
+<path d="M372 48C340 40 300 56 270 48M282 38l-13 10 13 9M372 125C340 117 300 133 270 125M282 115l-13 10 13 9M372 202C340 194 300 210 270 202M282 192l-13 10 13 9" fill="none" stroke="var(--p)" stroke-width="3" stroke-linecap="round"/>
+</g>
+<g font-size="16" text-anchor="middle">
+<text x="495" y="54">تطوير مهني قائم على المعاملات</text><text x="145" y="54">حوار تطويري</text>
+<text x="495" y="131">الامتثال</text><text x="145" y="131">الاستقصاء</text>
+<text x="495" y="208">إدارة الأداء</text><text x="145" y="208">النمو المهني</text>
+</g>
+</svg>
+</figure>
+${src(OLC)}
+`);
+
+add('olc-1',3,'المبادئ الجوهرية',`
+<span class="chip">${ic('key')}المبادئ الجوهرية</span>
+<h2>ثلاث قيم موجِّهة</h2>
+<p class="lead">لكل قيمة صورتها في الممارسة اليومية:</p>
+<div class="scroll"><table class="stack">
+<thead><tr><th>القيمة الموجِّهة</th><th>كيف تبدو في الممارسة</th></tr></thead>
+<tbody>
+<tr><td><b>${ic('search')} صدق المعلومات</b></td><td>شارك المنطق والأدلة التي تستند إليها آراؤك. تعامل مع وجهة نظرك على أنها فرضية، لا حقيقة.</td></tr>
+<tr><td><b>${ic('heart')} الاحترام المتبادل</b></td><td>افترض حسن النية، وأنصت بعمق، وانخرط في بناء المعنى المشترك، ولا سيما عند اختلاف وجهات النظر.</td></tr>
+<tr><td><b>${ic('hand')} الالتزام المشترك</b></td><td>اشترك مع الآخرين في صنع القرارات. وابنِ الشعور بالملكية من خلال التخطيط والمراجعة والمتابعة التعاونية.</td></tr>
+</tbody></table></div>
+<figure>
+<svg class="ill" viewBox="0 0 640 230" role="img" aria-label="ثلاث دوائر متداخلة للقيم الثلاث وفي وسطها الحوار المنفتح على التعلّم">
+<g filter="url(#rough)" fill-opacity=".85">
+<circle cx="250" cy="110" r="88" fill="var(--t2)" stroke="var(--t)" stroke-width="3"/>
+<circle cx="390" cy="110" r="88" fill="var(--o2)" stroke="var(--o)" stroke-width="3"/>
+<circle cx="320" cy="150" r="70" fill="var(--p2)" stroke="var(--p)" stroke-width="3" fill-opacity=".7"/>
+</g>
+<text x="420" y="85" text-anchor="middle" font-size="17">صدق المعلومات</text>
+<text x="220" y="85" text-anchor="middle" font-size="17">الاحترام المتبادل</text>
+<text x="320" y="200" text-anchor="middle" font-size="17">الالتزام المشترك</text>
+<text x="320" y="135" text-anchor="middle" font-size="15">حوار</text>
+<text x="320" y="155" text-anchor="middle" font-size="15">منفتح</text>
+</svg>
+</figure>
+${src(OLC)}
+`);
+
+add('olc-2',3,'تجاوز التغذية الراجعة الثنائية',`
+<span class="chip">${ic('scale')}لا ناعم ولا صلب</span>
+<h2>تجاوز التغذية الراجعة الثنائية</h2>
+<p class="lead">تجنّب «البيع الناعم» و«البيع الصلب»؛ فكلاهما يعيق النمو.</p>
+<div class="vs">
+<div class="card k2">${ic('heart')}<h4>البيع الناعم</h4><p>حماية العلاقات على حساب الرسالة، فيُطمس مضمونها.</p></div>
+<div class="mid">⟷</div>
+<div class="card k4">${ic('mega')}<h4>البيع الصلب</h4><p>فرض الحكم دون نقاش.</p></div>
+</div>
+<p>بدلًا من ذلك، استخدم الحوارات المنفتحة على التعلّم لبناء حوار يكون:</p>
+${grid([card('eye','شفافًا','لا غامضًا.','k3 fill'),card('q','استقصائيًا','لا توجيهيًا.','k3 fill'),card('hand','بنّاءً','لا متجنبًا للخلاف.','k3 fill')])}
+<h3>${ic('target')}تدريب سريع: صنّف العبارة</h3>
+<p>اقرأ كل عبارة يقولها قائد بعد زيارة صفية، ثم اختر نوعها.</p>
+<div class="quiz" id="quiz"></div>
+<p class="tiny">العبارات أمثلة تدريبية مقترحة لهذا الكتاب، وليست من نص الدليل. <span class="score" id="qscore"></span></p>
+${src(OLC)}
+`);
+
+add('olc-3',3,'شروط الأثر: الأمان النفسي',`
+<span class="chip">${ic('shield')}شروط الأثر</span>
+<h2>الأمان النفسي شرطٌ للأثر</h2>
+<p class="lead">تزدهر الحوارات المنفتحة على التعلّم حيث يشعر منسوبو المدرسة بالأمان للتحدث بصراحة وتحدي الافتراضات.</p>
+<h3>${ic('hand')}على القادة أن…</h3>
+${steps([['يقدموا نموذجًا في الانفتاح على التغذية الراجعة',''],['يواءموا بين أقوالهم وأفعالهم',''],['يبنوا عادات التحدي القائم على الاحترام','']])}
+<div class="vs">
+<div class="card bad">${ic('x')}<h4>دون أمان نفسي</h4><p>تخاطر الحوارات بأن تصبح <b>إجرائية</b> بدلًا من أن تكون <b>تحويلية</b>.</p></div>
+<div class="mid">أما</div>
+<div class="card good">${ic('check')}<h4>حين تُستخدم باستمرار</h4><p>فإنها تدعم:</p>${ul(['ثقافة الاستقصاء والتفكير التقويمي.','الفاعلية الجمعية في جهود التحسين.','الاتساق مع التوجيه (الكوتشينغ)، ودراسة الدرس، والتخطيط التعاوني للمناهج.'])}</div>
+</div>
+${note('<b>إعادة تموضع القيادة</b>يعيد هذا النهج تموضع القيادة بوصفها ممارسة للتعلّم المشترك، لا تنفيذًا من أعلى إلى أسفل.')}
+<p>${go('v1-3','الأمان النفسي في فيديو الحقيبة الأولى')}</p>
+${src(OLC)}
+`);
+
+add('olc-4',3,'الممارسات الرئيسية للقادة',`
+<span class="chip">${ic('chat')}الممارسات الرئيسية</span>
+<h2>خمس ممارسات رئيسية للقادة</h2>
+<ol class="steps">
+<li><b>صُغ مخاوفك بوصفها وجهات نظر، لا أحكامًا</b><span><span class="say">«يقلقني ذلك لأن…»</span></span></li>
+<li><b>شارك مبرراتك وادعُ الآخرين إلى نقدها</b><span></span></li>
+<li><b>اطلب آراء الآخرين وأعد صياغتها</b><span><span class="say">«ما رأيك؟»</span> ← <span class="say">«إذن ما أسمعه منك هو…»</span></span></li>
+<li><b>تحدَّوا الافتراضات معًا</b><span><span class="say">«ما الذي قادك إلى هذا الرأي؟ هل يمكن أن يكون هناك احتمال آخر؟»</span></span></li>
+<li><b>اتفقوا على الخطوات التالية بصورة تعاونية</b><span><span class="say">«ما الذي يمكن أن نجربه بعد ذلك؟»</span></span></li>
+</ol>
+<h3>${ic('q')}أسئلة تأملية</h3>
+${grid([card('chat','','إلى أي مدى تعكس حواراتنا المهنية حاليًا قيم الحوارات المنفتحة على التعلّم؟','k1'),card('people','','ما الأعراف الثقافية التي تدعم الحوار المنفتح أو تعيقه في مدرستنا أو مجموعتنا المدرسية؟','k2'),card('bulb','','كيف نقدم، بوصفنا قادة، نموذجًا في إظهار الهشاشة والفضول؟','k3')])}
+<h3>${ic('book')}قراءات إضافية</h3>
+${ul(['Robinson, V.M.J. (2021). <i>Open-to-learning Conversations: Background Paper</i>.','Kat Howard (2021). <i>The Power of Professional Conversations</i>.','Cardno, C. (2007). <i>Leadership learning – the praxis of dilemma management</i>.'])}
+${src(OLC)}
+`);
+
+/* ============ PART 4: OECD ============ */
+add('oe-0',4,'الورقة في سطور',`
+<span class="chip">${ic('globe')}OECD · 2009</span>
+<h2>تقويم المعلمين: الممارسات الحالية في دول OECD ومراجعة للأدبيات</h2>
+<p class="lead">ورقة عمل التعليم رقم 23، إعداد مارلين إيزوريه لصالح منظمة التعاون الاقتصادي والتنمية.</p>
+<h3>${ic('doc')}الملخص (ترجمة)</h3>
+<p>تناقش هذه الورقة أبرز القضايا المتعلقة بتقويم المعلمين في التعليم الابتدائي والثانوي، من خلال مراجعة الأدبيات الحديثة وتحليل الممارسات الحالية في دول المنظمة.</p>
+${steps([['إطار مفاهيمي','يبرز السمات الرئيسية لأنظمة تقويم المعلمين، ويؤكد أهمية توضيح أغراض التقويم: <b>ختاميًا</b> حين يُصمم لضمان تطبيق الممارسات التي تعزز تعلّم الطلاب، أو <b>تكوينيًا</b> حين يُجرى لأغراض التطوير المهني. ويشمل المعايير والأدوات والأطراف والعواقب المحتملة على الحياة المهنية.'],['قضايا خلافية','استخدام نتائج الطلاب لقياس أداء المعلم، ومزايا المقاربات المختلفة وعيوبها بحسب الغرض وقيود الموارد، وصعوبات التطبيق الناتجة عن تباين مصالح الأطراف وسبل تجاوزها.'],['الأدلة التجريبية','نتائج متباينة بسبب صعوبة تقدير آثار التقويم في جودة التدريس ودافعية المعلمين وتعلّم الطلاب، وختامًا: الظروف التي يبدو فيها التقويم أكثر فاعلية وعدالة وموثوقية.']])}
+${note('<b>الرسالة الجامعة</b>تطوير مقاربة شاملة لتقويم المعلمين أمر حاسم للتوفيق بين متطلبات الممارسة التعليمية الفضلى وتملّك المعلمين للعملية، ولتعزيز جاذبية مهنة التعليم والاعتراف بها.')}
+<p class="tiny">في هذا الجزء ترجمة عربية مكثفة وأمينة لمضمون الورقة، مرتبة وفق أقسامها، مع أرقام الفقرات الأصلية للرجوع إليها.</p>
+${src(OE('1–4 والملخص'))}
+`);
+
+add('oe-1',4,'أغراض التقويم: ختامي وتكويني',`
+<span class="chip">${ic('scale')}القسم 2.1</span>
+<h2>تقويم <u>للتدريس</u> أم تقويم <u>من أجل</u> التدريس؟</h2>
+<p class="lead">للتقويم غرضان رئيسيان: ضمان أن يؤدي المعلمون بأفضل ما لديهم لتعزيز تعلّم الطلاب، وتحسين ممارسة المعلم نفسه بتحديد نقاط القوة والضعف لأغراض التطوير المهني.</p>
+${tabs([
+['التقويم الختامي وضمان الجودة',`
+<h4>${ic('clip')} ما هو؟</h4>
+<p>أكثر صور التقويم وضوحًا: عبارات تلخيصية عن قدرات المعلم مقارنةً بمعايير التدريس «الجيد». وهو مصدر توثيق لا غنى عنه لمساءلة المعلمين عن مهنيتهم (فقرة 7–8).</p>
+<h4>${ic('eye')} لماذا المساءلة؟ مشكلة «الموكِّل والوكيل»</h4>
+<p>أولياء الأمور والسلطات وحتى مديرو المدارس لديهم وسائل محدودة لمعرفة مدى تصرف المعلمين وفق توقعات تعلّم الطلاب، بسبب <b>فجوة المعلومات</b>. ويمكن لنظام تقويم ختامي جيد التصميم أن يكفي لتشجيع الممارسات الفضلى لأنه يسد فجوة المعلومات مسبقًا (فقرة 9).</p>
+<h4>${ic('ladder')} قرارات وتقدير</h4>
+<p>يتيح اتخاذ قرارات مترتبة: التعيين والتثبيت، وفرص الترقية، والاستجابة للمعلمين غير الفاعلين (فقرة 10). ويمثل أساسًا للاعتراف بعمل المعلم والاحتفاء به؛ فمنذ تأسيس المجلس الوطني الأمريكي لمعايير التدريس المهنية (NBPTS) عام 1987 كُرِّم أكثر من 64 ألف معلم لأدائهم المتميز (فقرة 11).</p>`],
+['التقويم التكويني والتطوير المهني',`
+<h4>${ic('seed')} ما هو؟</h4>
+<p>تقدير نوعي للممارسة الحالية يحدد نقاط القوة والضعف ويوفر فرص تطوير مهني مناسبة. وبينما يُصدر التقويم الختامي أحكامًا على الأداء (<b>تقويم للتدريس</b>)، يُبرز التكويني سبل تحسين الممارسة (<b>تقويم من أجل التدريس</b>) (فقرة 13).</p>
+<h4>${ic('chat')} حوارات تثير التأمل</h4>
+<p>يقدّم المقيّمون تغذية راجعة بنّاءة، والحوارات مع المقيّمين أو الزملاء تشرك المعلمين في التأمل الذاتي؛ إذ يتبادلون الأساليب ويتعلّمون استراتيجيات جديدة من زملائهم (دانيلسون وماكغريل، 2000) (فقرة 14).</p>
+<h4>${ic('house')} أثر على المدرسة ومؤسسات الإعداد</h4>
+<p>تكيّف المدارس برامج التطوير المهني وفق احتياجات معلميها. ففي <b>فنلندا</b> مدير المدرسة قائد تربوي، ولدى معظم المدارس نقاشات سنوية لتقويم تحقيق الأهداف الفردية وتحديد أهداف العام التالي (فقرة 15). وتستفيد مؤسسات إعداد المعلمين كذلك، كما في نظام PACT في كاليفورنيا (فقرة 16).</p>`]
+])}
+${note('<b>متعارضان… لكن ليس بالضرورة متنافيين</b>كثيرًا ما يتعارض الغرضان الختامي والتكويني، لكنهما ليسا بالضرورة غير متوافقين. وفي الممارسة نادرًا ما تستخدم الدول نموذجًا خالصًا، بل مزيجًا فريدًا يدمج أغراضًا ومنهجيات متعددة (فقرة 17).')}
+<p>${go('v2-1','قارن بما يطرحه فيديو الحقيبة الثانية عن الغرضين')}</p>
+${src(OE('6–17'))}
+`);
+
+add('oe-2',4,'الأطراف الفاعلة ونطاق التقويم',`
+<span class="chip">${ic('people')}القسمان 2.2.1 و2.2.2</span>
+<h2>من يصمم التقويم؟ ومن يشمل؟</h2>
+<h3>${ic('people')}الأطراف المشاركة في التصميم والتطبيق</h3>
+${grid([
+card('flag','الحكومات','تحدد أهداف التعلّم الوطنية غالبًا بقانون (مثل قانون «لا طفل يتخلف عن الركب» الأمريكي 2001). ويتوقف دورها التنفيذي على درجة المركزية؛ وفرنسا حالة نموذجية للمركزية (19).','k1'),
+card('house','السلطات المحلية','إما مسؤولة عن تحقيق الأهداف الوطنية فتطبق إجراءاتها (أربع مقاطعات أمريكية)، أو تنفذ وتراقب ما تقرره الدولة (بلديات تشيلي، نظام 2004) (20).','k2'),
+card('star','قادة المدارس','كلما زادت اللامركزية زاد دورهم؛ ففي فنلندا تُتخذ كل القرارات المتعلقة بالمعلمين داخل المدارس (21).','k3'),
+card('book','الباحثون والمعلمون ذوو الخبرة','خبراء في تحديد ما هو التدريس «الجيد» والمعايير والأدوات المناسبة، كما في NBPTS (22).','k4'),
+card('hand','نقابات المعلمين','لا غنى عنها لتصميم عملية تراعي مخاوف المعلمين وتحقق توافقًا واسعًا؛ وآليات تقليل المقاومة يجب أن تُدمج في التصميم الأولي، ومنها التواصل المكثف والمستمر (23).','k1'),
+card('people','أولياء الأمور','نادرًا ما يشاركون مباشرة في التصميم أو التطبيق، إذ تمثل مصالحهم السلطاتُ الوطنية والمحلية (24).','k2')])}
+<h3>${ic('search')}أبعاد نطاق التقويم</h3>
+${tabs([
+['المنطقة',`<p>قد تختلف الإجراءات بحسب الإقليم في الدول الاتحادية أو شديدة اللامركزية؛ ففي ألمانيا تحدد وزارة كل ولاية (Land) جميع جوانب التقويم (26).</p>`],
+['نوع المدرسة',`<p>قد يقتصر على المدارس الحكومية أو يشمل بعض الخاصة المدعومة، كسياسة مقاطعة ألبرتا الكندية التي تشمل مدارس «تشارتر» والمدارس الخاصة المعتمدة (27).</p>`],
+['الخبرة',`<p>في إنجلترا تُحدَّد خصائص المعلمين لكل مرحلة مهنية، لكن دولًا كثيرة لا تميّز بعد التثبيت. ولا يوجد اتفاق: هناك من يرى أن الختامي أهم لذوي الخبرة، ومن يؤكد حاجتهم الأولى إلى تغذية راجعة تكوينية للحفاظ على دافعيتهم (28).</p>`],
+['الدورية',`<p>في هولندا تقوّم 38% من المدارس الابتدائية و62% من الثانوية معلميها بانتظام، وغالبًا سنويًا. وفي دول أخرى لا يكون التقويم الرسمي إلزاميًا إلا عند تقديم شكوى، كما في إيطاليا بعد التثبيت (29).</p>`],
+['إلزامي أم طوعي',`<p>تتيح بعض الدول التقويم الطوعي للتقدم لزيادة في الراتب أو منصب أعلى (إسبانيا). والرسمي يميل للأغراض الختامية الدنيا، وغير الرسمي يتيح أكبر الفرص التكوينية، والطوعي مفضَّل للأغراض الختامية المترتبة. وفي تشيلي يتعايش الإلزامي الدوري والطوعي للترقية (30).</p>`],
+['التطبيق التجريبي',`<p>بدأ نظام PACT في كاليفورنيا بعامين تجريبيين (2002–2004). وكلما زاد تأثير التقويم في الحياة المهنية للمعلمين زادت أهمية التجريب (31).</p>`]
+])}
+${src(OE('18–31'))}
+`);
+
+add('oe-3',4,'المعايير: إطار دانيلسون',`
+<span class="chip">${ic('clip')}القسم 2.2.3</span>
+<h2>ماذا نعني بالتدريس «الجيد»؟</h2>
+<p class="lead">يحتاج نظام التقويم العادل والموثوق إلى معايير تحدد ما ينبغي للمعلمين معرفته والقدرة على أدائه. ومن المراجع الأساسية <b>إطار التدريس لدانيلسون</b> (1996، 2007)، وهو في الوقت نفسه خريطة طريق للمعلمين الجدد، وبنية تساعد ذوي الخبرة على زيادة فاعليتهم، ووسيلة لتركيز جهود التحسين (32).</p>
+<h3>${ic('target')}المجالات الأربعة للإطار</h3>
+<div class="grid g2">
+${card('clip','التخطيط والإعداد','إظهار المعرفة بالمحتوى وطرائق التدريس، والمعرفة بالطلاب، واختيار الأهداف التعليمية، وتصميم تدريس متماسك، وتقييم تعلّم الطلاب.','k1')}
+${card('house','البيئة الصفية','تهيئة بيئة من الاحترام والألفة، وترسيخ ثقافة للتعلّم، وإدارة الإجراءات الصفية، وإدارة سلوك الطلاب، وتنظيم الحيز المادي.','k2')}
+${card('chat','التدريس','التواصل بوضوح ودقة، واستخدام أساليب الأسئلة والنقاش، وإشراك الطلاب في التعلّم، وتقديم التغذية الراجعة لهم، وإظهار المرونة والاستجابة.','k3')}
+${card('star','المسؤوليات المهنية','التأمل في التدريس، والاحتفاظ بسجلات دقيقة، والتواصل مع الأسر، والإسهام في المدرسة والمنطقة التعليمية، والنمو والتطور المهني، وإظهار المهنية.','k4')}
+</div>
+<h3>${ic('ladder')}أربعة مستويات أداء لكل عنصر</h3>
+${chain(['غير مرضٍ','أساسي','متقن','متميز'])}
+<p>المستويات مفيدة في الإشراف والتقويم، ويمكن استخدامها أيضًا في التقويم الذاتي ودعم علاقات الإرشاد والتوجيه وإثراء الحوار المهني؛ لذا يخدم الإطار الغرضين الختامي والتكويني. وتحذر دانيلسون من سوء الاستخدام: فالمكونات عامة، لكن مظاهرها تختلف باختلاف السياقات، فيجب ترجمتها إلى أمثلة محددة قابلة للملاحظة (34–35).</p>
+${note('<b>انتشار الإطار</b>تبنّت نسخًا معدلة منه أربع مقاطعات أمريكية (سينسيناتي، واشو، كوفنتري، فون)، ومقاطعة كيبك الكندية، واستُلهمت منه مجالات تشيلي الأربعة ومعاييرها العشرون. وطبقت إنجلترا إطارًا قريبًا منه بخمسة مستويات أداء (37). وفي ولاية آيوا ثمانية معايير (42 محكًا)، ستة منها قريبة جدًا من الإطار، واثنان يختلفان: الإنصاف صراحةً، وإثبات القدرة على رفع التحصيل، وهو الأكثر إثارة للجدل (38).')}
+<p>ويحذّر كلاينهينز وإنغفارسون (2004) من غياب معايير تشرح عمل التدريس بدقة، مؤكدين أن المعايير الشاملة والمتسقة والخاصة بكل مجال هي <span class="hl">الأساس الوحيد الموثوق لإصدار أحكام مفيدة على كفاءة المعلم</span> (36).</p>
+${src(OE('32–38'))}
+`);
+
+add('oe-4',4,'أدوات جمع الأدلة',`
+<span class="chip">${ic('search')}القسم 2.2.4</span>
+<h2>ستّ أدوات لجمع الأدلة</h2>
+<p class="lead">بينما يتحقق إجماع واسع حول معايير التدريس الجيد، فإن أدوات جمع الأدلة أكثر إثارة للخلاف بكثير؛ لأن طريقة جمع الأدلة قد تؤثر في نتائج التقويم (39).</p>
+${grid([
+flip('eye','الملاحظة الصفية','المصدر الأكثر شيوعًا في دول المنظمة (الأمريكتين وأوروبا وآسيا والمحيط الهادئ). تتيح رؤية المعلم في مكان عمله المعتاد، لكن فائدتها تختلف بحسب المقيّم والسياق (40).'),
+flip('chat','مقابلة المعلم','نادرًا ما تفيد في الحكم المباشر، وهي أنسب للنمو المهني. واستعداد المعلم لكشف نقاط ضعفه يتوقف على ثقته بالمحاور وتوقعه تغذية راجعة بنّاءة (41).'),
+flip('book','ملف الإنجاز','خطط دروس، وتسجيلات فيديو، ونماذج من أعمال الطلاب، وأوراق تأمل. والمعضلة: هل هو أداة للتقويم أم للتطوير؟ ومفيد خصوصًا للمعلمين المبتدئين (42).'),
+flip('chart','نتائج الطلاب','غير شائعة الاستخدام في دول المنظمة. قد تعكس الأداء خاصة بقياس «القيمة المضافة»، لكنها تلقى رفضًا قويًا لكونها معيبة أو غير عادلة (43).'),
+flip('clip','اختبار المعلم','استثنائيًا: اختبارات كتابية للمعرفة المنهجية والمهارات التربوية، كما للمعلمين الجدد في تشيلي أو المتقدمين للترقية في المكسيك (44).'),
+flip('people','الاستبانات','يعبئها المدير أو أولياء الأمور أو الطلاب. توفر رؤى مفيدة، مع الحذر لأن هؤلاء ليسوا خبراء تدريس، والدراسات حول موثوقيتها نادرة جدًا (45).')])}
+<p>${go('oe-7','أي الأدوات أنسب لأي غرض؟')}</p>
+${src(OE('39–45'))}
+`);
+
+add('oe-5',4,'المقيّمون',`
+<span class="chip">${ic('eye')}القسمان 2.2.5 و3.2</span>
+<h2>من يقيّم المعلم؟ نظرة من 360 درجة</h2>
+<figure>
+<svg class="ill" viewBox="0 0 640 330" role="img" aria-label="المعلم في المركز تحيط به خمسة أنواع من المقيّمين">
+<g filter="url(#rough)">
+<circle cx="320" cy="165" r="120" fill="none" class="sk" stroke-dasharray="8 8"/>
+<circle cx="320" cy="165" r="52" fill="var(--y)" class="sk"/>
+<ellipse cx="320" cy="42" rx="92" ry="30" fill="var(--t2)" stroke="var(--t)" stroke-width="3"/>
+<ellipse cx="505" cy="125" rx="92" ry="30" fill="var(--o2)" stroke="var(--o)" stroke-width="3"/>
+<ellipse cx="455" cy="285" rx="92" ry="30" fill="var(--p2)" stroke="var(--p)" stroke-width="3"/>
+<ellipse cx="185" cy="285" rx="92" ry="30" fill="var(--r2)" stroke="var(--r)" stroke-width="3"/>
+<ellipse cx="135" cy="125" rx="92" ry="30" fill="var(--soft)" class="sk"/>
+</g>
+<text x="320" y="172" text-anchor="middle" font-size="20">المعلم</text>
+<g font-size="15" text-anchor="middle">
+<text x="320" y="48">تقويم داخلي: المدير</text>
+<text x="505" y="131">تقويم خارجي: الأقران</text>
+<text x="455" y="291">التقويم الذاتي</text>
+<text x="185" y="291">أولياء الأمور</text>
+<text x="135" y="131">الطلاب</text>
+</g>
+</svg>
+<figcaption>مشاركة مقيّمين متعددين تُعد مفتاحًا للممارسات الناجحة؛ وينبغي أن يشارك أكثر من شخص في الحكم على جودة المعلم (70).</figcaption>
+</figure>
+${tabs([
+['المدير',`<p>يشارك المدير أو كبار الطاقم في معظم الدول، بتفاوت كبير: في 2003 كان 100% من طلاب الثانوية الأمريكيين في مدارس أفاد مديروها بإجراء ملاحظات صفية، مقابل 5% في البرتغال، ومتوسط المنظمة 60% (46).</p><p>${ic('check')} يبدو المديرون فاعلين في تمييز أفضل المعلمين وأضعفهم (أعلى وأدنى 10–20%).</p><p>${ic('x')} لكنهم يُظهرون قدرة ضئيلة على التمييز بين غالبية المعلمين، ويتأثرون بخصائص كالجنس والعمر والمؤهل، وبعوامل وجدانية كمدى الإعجاب بالمرؤوس أو الانطباع الأول، ويصعب عدّهم محايدين لاحتكاكهم اليومي بالمعلمين. لذا قد يفيد التقويم القائم على المدير في قرارات الفصل، لكنه ليس دقيقًا بما يكفي لربطه بزيادات الأجور (71).</p><p>${ic('star')} وفي الغرض التكويني، المدير أساسي لربط احتياجات المعلم بفرص التطوير وفق أهداف المدرسة، ولتقديم تغذية راجعة غير رسمية مستمرة طوال العام، ولجعل تحسين الأداء ضرورة استراتيجية (72).</p>`],
+['الأقران والمعلمون المتمرسون',`<p>«الأقران» معلمون متكافئون في المهام والتدريب والخبرة، لا يعملون في المدرسة نفسها ولا تربطهم صلة بالمعلم. و«المعلمون المتمرسون» ذوو معرفة عميقة وخبرة تربوية. الأولون يشاركون على قدم المساواة، والآخرون يقدمون منظورًا خبيرًا (47).</p><p>يعرف المقيّمون الخارجيون أطر المعايير وخصوصيات كل مجال، لكنهم أقل قدرة على تكييف العملية مع سياق المدرسة وقيمها (71). أما الأقران الذين يدرّسون المادة والصف نفسيهما فأقرب إلى كسب ثقة المعلم، فيتأمل ويعبر عن مخاوفه دون خوف من العقوبات (72).</p>`],
+['التقويم الذاتي',`<p>إشراك المعلمين في «تقويم التمكين» أساسي لكسب موافقتهم على العملية ولتعزيز أدائهم. وملف الإنجاز أداة مناسبة للتأمل الذاتي، لأن اختيار المعلم لما يضمّنه حكمٌ بحد ذاته. والغرض التكويني هو الغالب هنا (48).</p>`],
+['أولياء الأمور',`<p>دورهم غالبًا غير مباشر عبر الشكاوى أو الطلبات. والأدلة القليلة تشير إلى أنهم يقدّرون سمات تبتعد عن التحصيل: إسعاد الطلاب، والمعاملة الإنسانية، ودعم التعلّم، والتواصل الفعّال معهم. وبُعدهم عن المعايير المهنية وعما يجري في الصفوف يجعل تقديراتهم بعيدة عن الكفاية (49).</p>`],
+['الطلاب',`<p>نادرًا ما يُستشارون (المكسيك وإسبانيا والسويد في حالات محدودة). يرى بيترسون وزملاؤه أنهم يجيبون بموثوقية إن صيغت الأسئلة ببساطة، لكن عدّهم «عملاء» أمر مشكوك فيه بشدة؛ فهم لا يدفعون مباشرة، وهم أعضاء غير مختارين لا يستطيعون مغادرة المؤسسة أو اختيار معلميهم (50).</p>`]
+])}
+${src(OE('46–50 و70–72'))}
+`);
+
+add('oe-6',4,'الربط بالتقدير والتطوير المهني',`
+<span class="chip">${ic('coin')}القسمان 2.3 و2.4</span>
+<h2>ماذا يترتب على نتائج التقويم؟</h2>
+<p class="lead">في معظم دول المنظمة سلّم رواتب موحد وحوافز رسمية قليلة للممارسة الجيدة. ويحتج قطاع التعليم الأسترالي بأن من يختارون التدريس تحركهم الحوافز «الداخلية»، بينما العوامل الخارجية كالأجر هي الأهم في عزوف الناس عن المهنة وفي تركها (51).</p>
+${grid([
+card('coin','الربط بالأجر','يدعو هنيمان وزملاؤه إلى أجور قائمة على المعرفة والمهارة بدل السلّم الموحد. وقليل من الدول الأوروبية يربط الأجر بالأداء، كرومانيا: زيادة مؤقتة من 15% لعام إلى 20% لأربعة أعوام (52).','k1'),
+card('ladder','الربط بالتقدم الوظيفي','فرنسا وألمانيا واليونان وبولندا والبرتغال والمملكة المتحدة. لكنه قد لا يكفي حيث تُبلغ قمة السلّم مبكرًا؛ ففي أستراليا يصل معظم المعلمين إلى القمة بعد 10–12 عامًا (53).','k2'),
+card('flag','الترقية إلى القيادة','مثل إسبانيا وأستراليا. وتُنتقد لسببين: المعلم الجيد ليس بالضرورة مديرًا جيدًا، ومفارقة أن يُكافأ أفضل المعلمين بالتوقف عما يتقنونه: التدريس (54).','k4')])}
+<h3>${ic('link')}الحلقة الأهم: الربط بالتطوير المهني</h3>
+<p>قليل من الدول تربط الأداء المقوَّم بالتطوير المهني المستمر، مع أن <span class="hl">سلسلة منطقية بين التقويم وفرص التطوير ضرورية لتحسين التدريس</span> (55).</p>
+${chain(['التقويم','تحديد نقاط القوة والضعف','اختيار أنشطة تطوير تلبي الاحتياجات الفردية','وفق أولويات خطة تحسين المدرسة'])}
+<p>في إنجلترا، أُدخلت معايير جديدة في سبتمبر 2007 تربط ما يُتوقع من المعلم في كل مرحلة مهنية بفرص التحسن نحو المرحلة التالية؛ والمدارس التي تربط الاحتياجات الفردية بأولويات المدرسة وتطور الأنشطة المقابلة يُرجَّح أن تحقق أداءً جيدًا (56). ومع ذلك يبقى الكثير مما يجب عمله (57).</p>
+${note('<b>دون هذا الربط</b>لا تكفي عملية التقويم لتحسين أداء المعلمين، وغالبًا ما تصبح تمرينًا بلا معنى يقابله المعلمون بعدم الثقة، أو باللامبالاة في أحسن الأحوال (58).')}
+${src(OE('51–58'))}
+`);
+
+add('oe-7',4,'التصميم المتسق مع الغرض',`
+<span class="chip">${ic('gear')}القسم 3.2</span>
+<h2>التدريس «الجيد» لا التدريس «الناجح»</h2>
+<p class="lead">يميّز فنسترماخر وريتشاردسون (2005) بين «التدريس الناجح» بوصفه أداءً خالصًا، و«التدريس الجيد» الذي يركز على جودة فرص التعلّم المقدمة قياسًا بالمعايير. ولأنه لا توجد علاقة مباشرة ومؤكدة بين جودة المعلم ونتائج طلابه في الاختبارات المعيارية، فهناك اتفاق واسع على تفضيل <span class="hl">تقويم الممارسة</span> على تقويم «الأداء» (66).</p>
+<h3>${ic('scale')}كل أداة أقرب إلى غرض</h3>
+<div class="spec">
+<div class="ends"><span style="color:var(--t)">ختامي (مساءلة)</span><span style="color:var(--r)">تكويني (تطوير)</span></div>
+<div class="track"></div>
+<div class="tags"><div><span class="tag">نتائج الطلاب</span><span class="tag">اختبارات المعلمين</span><span class="tag">استبانات الأسر والطلاب</span><span class="tag">الملاحظة الصفية</span></div><div><span class="tag">مقابلة المعلم</span><span class="tag">وثائق يعدّها المعلم</span></div></div>
+</div>
+${grid([card('chart','للمساءلة','تقدير كمي وموضوعي وفق إطار موحد من بنود قليلة، يتيح المقارنة وتجميع الدرجات في مؤشر عام قد يوفر مقياسًا عادلًا للمكافأة (68).','k1'),card('seed','للتطوير','أدوات ومعايير نوعية ومخصصة تحدد مجالات القوة والضعف وتقدم تغذية راجعة بنّاءة بحسب خبرة المعلم وسياق المدرسة (68).','k4')],'g2')}
+<h3>${ic('coin')}لكن الموارد محدودة</h3>
+<p>تعدد الأدوات والمقيّمين أساس أمتن، لكن الأنظمة الشاملة مكلفة في كل مرحلة (67):</p>
+${ul(['وقت للنقاش والتشاور مع جميع الأطراف للوصول إلى اتفاق على التصميم.','تدريب المقيّمين مكلف.','عبء عمل إضافي على المعلمين والمقيّمين ما لم يُخفَّف من مسؤوليات أخرى.','مواءمة إصلاحات أوسع كفرص التطوير المهني تتطلب موارد أكثر.'])}
+${note('<b>المعضلة</b>المفاضلة ليست بسيطة؛ لأن مزايا أدوات معينة للغرض الختامي هي عادةً عيوب للغرض التكويني، والعكس صحيح (67).')}
+<p>ملفات الإنجاز مثيرة للاهتمام لأنها تُركَّب بحسب الغرض؛ وهناك من يرى أنها لا ينبغي أن تُستخدم للتقويم الختامي. والملفات الإلكترونية تسهّل الوصول والتغذية الراجعة، لكنها تمنح أفضلية لمن يتقن التقنية، وتتطلب وقتًا وجهدًا كبيرين (69).</p>
+${src(OE('66–69'))}
+`);
+
+add('oe-8',4,'نتائج الطلاب مقياسًا لأداء المعلم؟',`
+<span class="chip">${ic('chart')}القسم 3.1</span>
+<h2>هل نقيس المعلم بنتائج طلابه؟</h2>
+<p class="lead">فكرة جذابة لأن الغاية النهائية من التدريس هي تحسين التعلّم. ويرى براون (2005) أنها واعدة لأنها تنقل النقاش نحو تعلّم الطلاب، وتقدم قياسًا كميًا. ونماذج «القيمة المضافة» التي تضبط النتائج السابقة للطلاب تمثل تقدمًا مهمًا (60).</p>
+<p>لكن ثمة تباينًا لافتًا بين <b>حماس صانعي السياسات</b> و<b>تحفظات الباحثين</b> الذين درسوا خصائصها التقنية؛ ولا يزال ربط الأجر بها نادرًا جدًا، كنظام STAR في فلوريدا (61).</p>
+<h3>${ic('x')}ثلاثة أنواع من القيود</h3>
+${tabs([
+['إحصائية',`<p>معظم الباحثين غير مقتنعين بأن الجيل الحالي من نماذج القيمة المضافة صادق وموثوق بما يكفي لتقويم المعلمين الأفراد بعدالة (62).</p>${ul(['نقص البيانات الموثوقة، لأن الطلاب نادرًا ما يخضعون لاختبارات معيارية سنوية.','التباين في العينات يسبب عدم دقة، خاصة في المرحلة الابتدائية حيث قلة الطلاب في الصف.'])}`],
+['منهجية',`<p>لا يمكن للنماذج، مهما بلغت درجة تطورها، أن تستوعب كل العوامل المؤثرة ولا أن تعكس كل مخرجات التعلّم (63):</p>${ul(['خلفية الأسرة ودعمها، والحضور، والأقران، والمناخ الصفي، وسياسات المدرسة، وتوافر المواد.','عوامل يوم الاختبار: «كلب ينبح في الملعب، موسم إنفلونزا حاد، طالب مشاغب في الصف».','الآثار التراكمية للمعلمين على مدى سنوات لا تُقاس بدقة في نقاط زمنية منفصلة.','أثر التدريس يتجاوز القراءة والحساب إلى مهارات نفسية ومدنية والتعلّم مدى الحياة.'])}`],
+['نظرية',`${ul(['الارتباط الإحصائي ليس علاقة سببية.','الاختبارات المعيارية لم تُصمَّم لتقويم المعلمين ولا لرصد الفروق الصغيرة في التدريس.','قد تُحدث تشوهات: تضييق المنهج على ما يُختبر، والتركيز على الطلاب القريبين من درجة النجاح على حساب المتأخرين والمتقدمين، بل وحالات غش.','قد تكشف غير الفاعلين، لكنها لا تميّز بعدالة بين المعلمين الفاعلين ولا تحدد أنشطة التطوير المطلوبة.','قد تُحمّل المعلم مسؤولية أداء الطالب كاملًا، بينما التدريس الناجح مسؤولية مشتركة بين الحكومات والمدارس والمهنة.'])} <p class="tiny">(64)</p>`]
+])}
+<h3>${ic('check')}إجماع واسع في الأدبيات على اتجاهين</h3>
+${grid([card('x','لا مقياسًا وحيدًا','لا ينبغي استخدام نتائج الطلاب مقياسًا وحيدًا لأداء المعلم.','k4 fill'),card('x','لا بسذاجة في القرارات الوظيفية','بما فيها الأجر، لخطر معاقبة المعلمين أو مكافأتهم على نتائج خارجة عن سيطرتهم.','k4 fill')],'g2')}
+<p class="tiny">مثال: قررت الهيئة التشريعية لولاية نيويورك في أبريل 2008 حظر استخدام درجات الاختبارات في تقويم المعلمين (65).</p>
+${src(OE('60–65'))}
+`);
+
+add('oe-9',4,'صعوبات التطبيق وتعارض المصالح',`
+<span class="chip">${ic('scale')}القسم 3.3.1</span>
+<h2>حجج مع التقويم وحجج ضده</h2>
+<p class="lead">صانعو السياسات وأولياء الأمور يميلون إلى ضمان الجودة والمساءلة، بينما يتوقع المعلمون ونقاباتهم فرصًا للاعتراف الاجتماعي بعملهم وللنمو المهني من خلال نظام تكويني (73).</p>
+${quote('كينيدي (2005)، فقرة 74','رفض المعلمين «شديدي الالتزام» للإصلاحات لا ينبع من عدم رغبتهم في التغيير، بل من «الحقيقة المحزنة أن معظم الإصلاحات لا تعترف بواقع التدريس الصفي».')}
+<h3>${ic('clip')}الجدول 1 من الورقة: خلاصة الحجج</h3>
+${tabs([
+['المساءلة',`<div class="grid g2"><div class="card good">${ic('check')}<h4>مع</h4>${ul(['النظام الحالي لا يحاسب المعلمين على ممارستهم وأدائهم؛ إنه تمرين بيروقراطي بلا معنى يحتاج إلى تغيير.','للسلطات المحلية وأولياء الأمور «الحق» في إنشاء آليات لضمان الجودة.','مراجعة الأداء تزيد الدعم السياسي والعام لأنظمة التعليم.'])}</div><div class="card bad">${ic('x')}<h4>ضد</h4>${ul(['تصميم نظام عادل ودقيق للمساءلة عبث، لأن الأداء لا يمكن تحديده موضوعيًا و«التدريس الجيد» يتخذ أشكالًا متعددة.','التدريس يحتاج إلى بيئة آمنة بعيدة عن الضغوط السياسية والاجتماعية والتجارية.'])}</div></div>`],
+['الحوافز والتقدير',`<div class="grid g2"><div class="card good">${ic('check')}<h4>مع</h4>${ul(['يتيح التقويم تحديد ذوي الأداء الجيد كما في الأسواق الأخرى.','يوفر أساسًا لزيادات أجور تتجاوز السلّم الموحد القائم على الخبرة فقط، وهو ضروري لجعل المهنة أكثر جاذبية.','هناك حاجة للاستجابة للمعلمين غير الفاعلين.'])}</div><div class="card bad">${ic('x')}<h4>ضد</h4>${ul(['المعلمون لا تحركهم المكافآت المالية بل الجوانب «الداخلية» وظروف العمل المواتية، وقد يُحبَط بعضهم بسبب إجراءات التقويم.','سياسة أبوية تَصِم المعلمين.','آليات السوق لا مكان لها في التعليم.'])}</div></div>`],
+['التطوير المهني',`<div class="grid g2"><div class="card good">${ic('check')}<h4>مع</h4>${ul(['يتيح للمعلمين تحديد نقاط قوتهم وضعفهم مقارنةً بأهداف المدرسة وتقدير احتياجاتهم من التطوير؛ وهو ضروري للحفاظ على دافعيتهم.'])}</div><div class="card bad">${ic('x')}<h4>ضد</h4>${ul(['اختيار أنشطة التطوير ينبغي ألا ينبع من نتائج التقويم بل يقرره المعلم بنفسه.','المدارس لا توفر أنشطة تطوير في المجالات التي تحتاج إلى تحسين.'])}</div></div>`],
+['التكلفة',`<div class="grid g2"><div class="card good">${ic('check')}<h4>مع</h4>${ul(['النظام الحالي يهدر الوقت والجهد والمال.'])}</div><div class="card bad">${ic('x')}<h4>ضد</h4>${ul(['نظام التقويم الشامل مكلف ويستهلك الوقت.'])}</div></div>`],
+['الآثار',`<div class="grid g2"><div class="card good">${ic('check')}<h4>مع</h4>${ul(['يحسّن ممارسة المعلم وتعلّم الطلاب.','يعزز التعاون بين المعلمين عبر النقاشات المهنية وتبادل الممارسات، وبينهم وبين القادة الذين يتوقعون منهم التغذية الراجعة والتوجيه.'])}</div><div class="card bad">${ic('x')}<h4>ضد</h4>${ul(['يحدث آثارًا سلبية كتضييق المنهج وإهمال بعض الطلاب.','يقلل التعاون بين المعلمين بسبب التنافس، وبينهم وبين القادة بسبب العلاقات الهرمية بين «المقيِّم والمقيَّم».'])}</div></div>`]
+])}
+<h3>${ic('people')}الواقع أقل حدة من هذا التقسيم</h3>
+${ul(['أكبر نقابتين أمريكيتين تروّجان لشهادة NBPTS، لكنها طوعية وبلا عواقب سلبية؛ وقد يختلف موقفهما من نظام إلزامي عام (76).','المعلمون الأصغر سنًا قد يتقبلون التقويم الختامي وربطه بالأجر أكثر من ذوي الخبرة (77).','بين من تجاوزت خبرتهم 25 عامًا: مجموعة تواصل اهتمامها بتحديث معرفتها، وأخرى يتزايد لديها الإرهاق وخيبة الأمل (داي وغو، 2007) (77).'])}
+${src(OE('73–77'))}
+`);
+
+add('oe-10',4,'سبل تجاوز العقبات',`
+<span class="chip">${ic('key')}القسم 3.3.2</span>
+<h2>ثلاثة مفاتيح لتجاوز العقبات</h2>
+<p class="lead">رغم التحديات، ينبغي تخصيص الوقت والموارد لإعادة تصميم نظام تقويم مقبول على نطاق واسع، وإلا ستبقى المخاوف المرتبطة بالإجراءات البيروقراطية المهدرة والمحبطة (78).</p>
+${steps([
+['الحوار والتشاور','إشراك جميع الأطراف، خصوصًا المعلمين ونقاباتهم، منذ بداية النقاش. فالمعلمون هم «النواة الفنية» لأنظمة التعليم؛ وإذا صُممت الإجراءات من أعلى دون إشراكهم ينشأ «ارتباط رخو» بين الإدارة والمعلمين، فلا يضمن الجودة ويثبط التأمل والمراجعة بين المعلمين أنفسهم (79).'],
+['دعم المعلمين لفهم التقويم وتملّكه','يجب أن يعرف المعلمون ما يُتوقع منهم قبل بدء العملية: شفافية كاملة في المعايير والإجراءات، مع الدعم والتوجيه، كدليل فهم شهادة NBPTS الذي يشرح النظام ويقدم نصائح للنجاح (80).'],
+['التطبيق التجريبي قبل التعميم','طريقة فعالة التكلفة لضمان صلاحية النظام وموثوقيته؛ ويلزم عام تجريبي واحد على الأقل، مع الحذر في اختيار مدارس ومعلمين ممثلين، لأن التوسع قد يكشف مشكلات جديدة تقلل المصداقية (81).']])}
+${note('<b>رابط بالبرنامج</b>يتقاطع المفتاح الأول مع المبدأ الأول في فيديو الحقيبة الثانية: إشراك المعلمين في عملية التقويم.')}
+${src(OE('78–81'))}
+`);
+
+add('oe-11',4,'الأدلة الكمية: نتائج متباينة',`
+<span class="chip">${ic('chart')}القسم 4.1</span>
+<h2>ماذا تقول الأرقام عن أثر التقويم؟</h2>
+<p class="lead">تؤكد الأدبيات أن المعلمين مؤثرون بقوة في تحصيل الطلاب، لكنها أكثر ترددًا في تحديد جوانب المعلم المهمة ووزنها مقارنة بعوامل الأسرة والطالب والمدرسة. وقياس أثر التقويم نفسه أصعب (83–84).</p>
+<h3>${ic('search')}الوصول بطريقة الاستبعاد</h3>
+<p>ميّز هانوشيك بين السمات الملاحظة للمعلم (الخلفية، الجنس، المؤهل) و«مهاراته» غير القابلة للقياس الكمي (إدارة الصف، تقديم الأفكار المجردة، التواصل)، أي <span class="hl">ممارسته</span>. ووجدت دراسات لاحقة علاقة ضعيفة بين المؤهل وسنوات الخبرة وتقدم الطلاب، فاستُنتج أن الممارسات، وبالتالي تقويمها، هي ما يهم (85–86).</p>
+<h3>${ic('scale')}أدلة متباينة</h3>
+${grid([
+card('check','شهادة NBPTS','عدة دراسات وجدت أن طلاب المعلمين الحاصلين عليها يحققون نتائج أفضل، خاصة طلاب الأقليات وذوي الاحتياجات الخاصة؛ ودراسات أخرى لم تجد فرقًا دالًا (89).','k1'),
+card('check','سينسيناتي','وجد ميلانوفسكي (2004) ارتباطات موجبة دالة بين تقديرات التقويم والقيمة المضافة لتحصيل الطلاب (90).','k1'),
+card('q','مقاطعة واشو','المعلمون ذوو الدرجات العالية مرتبطون بنتائج أفضل، لكنهم لا يبدون أنهم يقلّصون فجوات التحصيل؛ ما يثير الشك في قدرة النظام على تمييز ممارسات الإنصاف (90).','k2'),
+card('seed','أثر مُدرَك على الممارسة','يطبق المعلمون في صفوفهم ما تعلّموه من عملية التقويم، ويكتسبون حماسًا جديدًا للمهنة، ويتولى المتمرسون أدوار الإرشاد والتوجيه (91).','k3'),
+card('x','فيغليو وكيني (2007)','لم يكن تكرار التقويم دالًا إحصائيًا، بينما ارتبطت الحوافز المالية إيجابيًا بتحصيل الطلاب (92).','k4')])}
+${note('<b>الاستنتاج</b>ربما لا يكون تكرار التقويم هو المهم، بل <u>جودة</u> عملية التقويم وإحكامها؛ وهذا ما يفسر تركيز الدراسات على تصميم أنظمة تقويم ناجحة أكثر من القياس الكمي لآثارها (93).')}
+${src(OE('82–93'))}
+`);
+
+add('oe-12',4,'متى يكون التقويم أكثر فاعلية؟',`
+<span class="chip">${ic('star')}القسم 4.2</span>
+<h2>خمس ظروف تجعل التقويم أكثر فاعلية</h2>
+${steps([
+['إشراك المعلمين في كل مراحل العملية','أن يتفقوا مع الإطار الذي يحدد معايير المهنة (كإنشاء مجالس التدريس في أيرلندا)، وأن يُدعموا لفهم ما يُتوقع منهم، في انتقال من تقويم «يُجرى على» المعلمين إلى تقويم «يُجرى مع» المعلمين، وأن تتاح لهم فرص التعبير عن آرائهم ومخاوفهم بعد تطبيق النظام (95–97).'],
+['تدريب المقيّمين','على التقدير وفق الأدلة والمعايير ومستويات الجودة، خصوصًا المديرين الذين قد تكون معرفتهم بمحتوى المادة محدودة، وعلى تقديم تغذية راجعة بنّاءة وتوجيه (98).'],
+['إعفاء المقيّمين والمعلمين جزئيًا من مهام أخرى','فالمعلمون قد يقبلون المعايير لكنهم يتحفظون حين يزيد النظام أعباءهم؛ ويجب تخفيف العبء الإداري عن المديرين ليتفرغوا للتقويم والتغذية الراجعة والتوجيه (99).'],
+['التطبيق التجريبي والمراجعة المستمرة','مع دراسات الصدق والثبات، و«عملية معايرة» تقارن تقديرات المقيّمين بتقديرات خبراء وتناقش الفروق، ولا يُسمح بالتقويم إلا للمقيّمين المعتمدين (100).'],
+['دمج التقويم في سياسات أوسع لجودة المعلمين','لا ينبغي أن يحل محل الإعداد والترخيص، وبرامج الاستقراء، والتطوير المهني، والتغذية الراجعة غير الرسمية المستمرة، والاعتراف الأوسع بخبرة المعلمين (101).']])}
+<h3>${ic('eye')}ما الذي يجعل المعلمين يتقبلون النظام؟</h3>
+<p>وجد ميلانوفسكي وهنيمان (2001) أن تقبّل المعلمين العام لنظام جديد ارتبط بـ:</p>
+${grid([card('check','قبول معايير التدريس','','k1'),card('scale','عدالة العملية المُدرَكة','','k2'),card('star','صفات المقيّم','','k3'),card('seed','أثر إيجابي على تدريسهم','','k4')])}
+<p class="tiny">وقد تلقى المعلمون في تلك الحالة يومًا ونصف يوم من التدريب لفهم المجالات والمعايير وما يبحث عنه المقيّمون وإعداد ملف الإنجاز (97).</p>
+${src(OE('94–101'))}
+`);
+
+add('oe-13',4,'نماذج من دول المنظمة',`
+<span class="chip">${ic('globe')}الملحق 2</span>
+<h2>خمسة نماذج، خمسة توازنات</h2>
+<div class="spec">
+<div class="ends"><span style="color:var(--t)">ختامي</span><span style="color:var(--r)">تكويني</span></div>
+<div class="track"></div>
+<div class="tags"><div><span class="tag">سينسيناتي</span><span class="tag">فرنسا (بيروقراطي)</span></div><div><span class="tag">تشيلي (توفيق)</span><span class="tag">إنجلترا</span><span class="tag">فنلندا</span></div></div>
+</div>
+<p class="tiny">موضع كل نموذج تقريبي، مستنتج من العناوين التي صنّفتها الورقة بها.</p>
+${tabs([
+['سينسيناتي (أمريكا)',`<h4>ختامي مرتبط بالأجر</h4>${ul(['مقاطعة حضرية: 48 ألف طالب، و3 آلاف معلم، وأكثر من 70 مدرسة وبرنامجًا.','صُمم 1998–1999، وجُرّب 1999–2000، وعُمّم منذ 2000–2001.','17 معيارًا في 4 مجالات مستمدة من إطار دانيلسون، بأربعة مستويات أداء.','ست ملاحظات صفية (أربع يجريها معلم مقيِّم متفرغ لثلاث سنوات، واثنتان للمدير ومساعده) وملف إنجاز.','تقويم شامل في العامين الأول والثالث ثم كل خمس سنوات.','معايرة المقيّمين على دروس مسجلة، ومنذ 2001–2002 لا يقيّم إلا من يبلغ معيار الاتفاق.','رفض المعلمون ربط التقويم بالأجر في تصويت خاص في مايو 2002.'])}`],
+['فنلندا',`<h4>تكويني ضمن سياسات المدرسة</h4>${ul(['أُلغي نظام التفتيش والإشراف على المعلمين عام 1990 ولم يُستبدل بنظام خارجي مماثل.','ثقة عالية جدًا بكفاءة المدارس والمعلمين ومهنيتهم.','التقويم الذاتي وسيلة رئيسية للتحسين المهني.','قادة المدارس يشركون المعلمين في التأمل ويبنون ثقافة تقويم.','نقاشات سنوية بين القائد والمعلم لتقويم تحقيق الأهداف الشخصية ووضع أهداف جديدة تلائم تحليل المعلم واحتياجات المدرسة.'])}`],
+['إنجلترا',`<h4>تحول نحو التكويني</h4>${ul(['صُمم أصلًا لأغراض ختامية، ثم أثيرت مخاوف حول العدالة والآثار السلبية.','معايير سبتمبر 2007 تعزز الربط بين التقويم واحتياجات التطوير المهني وأهداف المدرسة.','خمس مراحل مهنية: حالة المعلم المؤهل، المعلمون على السلّم الرئيس، ما بعد العتبة، المعلمون المتميزون، المعلمون ذوو المهارات المتقدمة.','ثلاثة مجالات: السمات المهنية، والمعرفة والفهم المهنيان، والمهارات المهنية.','إدارة الأداء هي العملية الرئيسية لنقاشات منتظمة حول تطلعات المعلم المهنية وتطوره.'])}`],
+['تشيلي',`<h4>التوفيق بين الغرضين</h4>${ul(['قانون 2004 بعد نحو سبع سنوات من النقاش والتفاوض.','موجّه لتحسين التدريس والتعلّم دون فرض نموذج تدريس محدد.','4 مجالات و20 معيارًا، بمستويات: غير مرضٍ، أساسي، كفء، متميز.','أربعة مصادر: ملف إنجاز مع فيديو لدرس، واستمارة تقويم ذاتي، ومقابلة منظمة مع قرين مقيِّم، وتقرير من إدارة المدرسة؛ كل أربع سنوات.','الأقران المقيّمون يُعدّون خصيصًا ويجتازون اختبارًا، ولا يعملون في المدرسة نفسها.','«أساسي» و«غير مرضٍ»: فرص تطوير مخصصة؛ ويُعاد تقويم غير المرضي بعد عام، ويُفصل بعد تقويمين متتاليين غير مرضيين.','«كفء» و«متميز»: أولوية في الترقية والتطوير، وإمكانية التقدم لمكافأة باجتياز اختبار.','لا ربط بنتائج الطلاب (عارضته النقابة بشدة) ولا بالسلّم الوظيفي.'])}`],
+['فرنسا',`<h4>تقويم نابع من إجراءات بيروقراطية</h4>${ul(['يوصف بأنه «غير عادل كثيرًا» و«غير فعال كثيرًا» و«يولّد ضيقًا ومعاناة أحيانًا».','الابتدائي: مفتش. الثانوي: مفتش (60% من الدرجة) ومدير المدرسة (40%).','الفاصل بين تقويمين 3–4 سنوات في الابتدائي و6–7 في الثانوي، والمفتش مسؤول عن 350–400 معلم.','ملاحظة صفية واحدة تليها مقابلة يركز فيها المعلم على الرد على الانتقادات بدل مناقشة احتياجاته.','لا إطار يحدد التدريس «الجيد»، والمعايير الأوضح إدارية كالانضباط والحضور.','لا ربط بالتطوير المهني، ومساحة ضئيلة للتأمل الذاتي أو التعلّم بين الأقران.'])}`]
+])}
+${src(OE('الملحق 2'))}
+`);
+
+add('oe-14',4,'الخاتمة والإطار المفاهيمي',`
+<span class="chip">${ic('flag')}القسم 5 والملحق 1</span>
+<h2>ما الذي تتفق عليه الأدبيات؟</h2>
+<p class="lead">تتنوع أنظمة تقويم المعلمين في دول المنظمة تنوعًا كبيرًا، ويبدو التقويم مثيرًا للجدل بشكل خاص حيث <span class="hl">ينبع من إجراءات بيروقراطية مطلوبة بدل أن يكون جزءًا لا يتجزأ من سياسات أوسع للمعلمين والمدارس</span> (102).</p>
+${grid([card('target','توضيح الغرض','الحاجة إلى توضيح الغرض الذي يُركَّز عليه.','k1'),card('people','تنويع المقيّمين والمعايير','لتعكس تعقيد تحديد ما هو التدريس الجيد.','k2'),card('hand','إشراك المعلمين','طوال تطوير عملية التقويم، لأن النظام الفعّال والعادل والموثوق يتطلب تقبّلهم وتملّكهم له.','k3')])}
+${note('<b>الخلاصة</b>تطوير مقاربة شاملة قد يكون مكلفًا، لكنه حاسم للتوفيق بين متطلبات جودة التعليم، وتحسين الممارسات التدريسية عبر التطوير المهني، والاعتراف بمعارف المعلمين ومهاراتهم وكفاياتهم (103).')}
+<h3>${ic('gear')}الإطار المفاهيمي لتقويم المعلمين (الملحق 1)</h3>
+<div class="grid">
+${card('people','الأطراف','الحكومات، والسلطات اللامركزية، وقادة المدارس، والمعلمون ونقاباتهم، وأولياء الأمور والطلاب.','k1')}
+${card('search','النطاق','وطني أو إقليمي، ونوع المدرسة، والدورية، وإلزامي أو طوعي، وموحد أو بحسب الخبرة، وتجريبي أو شامل.','k2')}
+${card('eye','المقيّمون','داخلي، وخارجي، وذاتي، وأولياء الأمور، والطلاب.','k3')}
+${card('clip','الأدوات','الملاحظة، والمقابلة، وملف الإنجاز، ونتائج الطلاب، واختبارات المعلمين، والاستبانات.','k4')}
+</div>
+<div class="grid g2">
+<div class="card k1 fill">${ic('clip')}<h4>التقويم الختامي</h4>${ul(['المساءلة وضمان الجودة (لصانعي السياسات وأولياء الأمور).','التقدير والمكافآت: الاعتراف، والترقية، وزيادات الأجر، ومكافآت غير مالية، والاستجابة للمعلمين غير الفاعلين.','← جعل التدريس خيارًا مهنيًا جذابًا والاحتفاظ بالمعلمين الفاعلين.'])}</div>
+<div class="card k4 fill">${ic('seed')}<h4>التقويم التكويني</h4>${ul(['تحديد نقاط القوة والضعف، وتغذية راجعة بنّاءة، وتوجيه نحو برامج تطوير مناسبة.','← الحفاظ على دافعية المعلمين، وتحسين التعلّم، والحد من عدم الإنصاف.','تحسين القيادة المدرسية: تكييف التطوير المهني، وتحسين المتابعة والتوجيه، وإشراك المعلمين في السياسات.'])}</div>
+</div>
+${src(OE('102–103 والملحق 1'))}
+`);
+
+/* ============ CLOSING ============ */
+add('end',5,'جسور بين المصادر',`
+<span class="chip">${ic('link')}خاتمة الكتاب</span>
+<h2>جسور بين المصادر الأربعة</h2>
+<p class="lead">أفكار تتكرر عبر المصادر، ويمكن للمدرب المركزي أن يبني عليها روابط واضحة أثناء التقديم. اضغط أي رابط للانتقال.</p>
+<div class="scroll"><table class="stack">
+<thead><tr><th>الفكرة</th><th>أين تظهر؟</th></tr></thead>
+<tbody>
+<tr><td><b>الحوارات المنفتحة على التعلّم</b></td><td>${go('v1-4','الحقيبة الأولى')} · ${go('v2-6','الحقيبة الثانية')} · ${go('olc-1','الدليل')}</td></tr>
+<tr><td><b>الأمان النفسي</b></td><td>${go('v1-3','الحقيبة الأولى')} · ${go('olc-3','الدليل: شروط الأثر')}</td></tr>
+<tr><td><b>غرضا التقويم</b></td><td>${go('v2-1','الحقيبة الثانية')} · ${go('oe-1','OECD: ختامي وتكويني')}</td></tr>
+<tr><td><b>تعدد مصادر الأدلة والمقيّمين</b></td><td>${go('v2-4','الحقيبة الثانية')} · ${go('oe-4','OECD: الأدوات')} · ${go('oe-5','OECD: المقيّمون')}</td></tr>
+<tr><td><b>إشراك المعلمين وصوتهم</b></td><td>${go('v2-3','المبادئ الأربعة')} · ${go('oe-10','OECD: تجاوز العقبات')} · ${go('oe-12','OECD: ظروف الفاعلية')}</td></tr>
+<tr><td><b>ربط التقويم بالتطوير المهني</b></td><td>${go('v2-2','الحقيبة الثانية')} · ${go('oe-6','OECD: الربط بالتطوير')}</td></tr>
+<tr><td><b>العلاقات أساس القيادة</b></td><td>${go('v1-7','الحقيبة الأولى')} · ${go('v2-7','الحقيبة الثانية')}</td></tr>
+</tbody></table></div>
+<h3>${ic('q')}أسئلة ختامية للمدرب المركزي</h3>
+<p class="tiny">أسئلة مقترحة تجمع ما ورد في المصادر:</p>
+${grid([card('house','بيئة العمل','ما الظروف التي أريد أن يختبرها المشاركون في جلستي ليشعروا بالأمان عند مناقشة مخاوفهم؟','k1'),card('scale','الغرض','كيف أساعد القادة على كشف افتراضاتهم حول الغرض من التقويم مبكرًا؟','k2'),card('chat','الحوار','كيف أُظهر في تيسيري نفسه قيم صدق المعلومات والاحترام والالتزام المشترك؟','k3'),card('globe','الأدلة','أي شاهد بحثي من ورقة OECD أحتاجه للرد على تحفظات المشاركين؟','k4')])}
+${note('<b>شكرًا لقراءتك</b>«لا تنشأ بيئة العمل المنتجة من تلقاء نفسها، بل تُبنى بصورة مقصودة.»')}
+`);
+const QZ=[
+ ['«الدرس كان جيدًا عمومًا… ربما بعض الأمور الصغيرة، لا تشغل بالك بها.»',0],
+ ['«إدارة الصف عندك ضعيفة، وعليك تغييرها ابتداءً من الأسبوع القادم.»',1],
+ ['«لاحظت أن ثلث الطلاب لم يشاركوا في النقاش، ويقلقني ذلك لأن… ما قراءتك لما حدث؟»',2],
+ ['«أنا متأكد أن السبب هو طريقة شرحك، ولا يوجد تفسير آخر.»',1],
+ ['«لن نتحدث عن الواجبات اليوم، أعرف أن لديك ضغطًا كبيرًا.»',0],
+ ['«إذن ما أسمعه منك هو أن الوقت لم يكفِ للتطبيق… ما الذي يمكن أن نجربه في المرة القادمة؟»',2]
+];
+const QO=['بيع ناعم','بيع صلب','حوار منفتح على التعلّم'];
+const QF=['يحمي العلاقة لكنه يطمس الرسالة.','يفرض الحكم دون نقاش.','يصوغ القلق وجهةَ نظر ويدعو إلى الحوار.'];
+const BAL=v=>v<30?'<b>يميل النظام نحو التطوير.</b> تذكّر: هذا لا يعني التخفيف من صرامة التقويم؛ فلا تزال هناك حاجة إلى الحوارات الصعبة والتعامل مع حالات الأداء المنخفض.':v>70?'<b>المساءلة تهيمن.</b> قد يتحول تقويم الأداء إلى عملية إجرائية، أو يشعر المعلمون بأنه يرتبط بالمحاسبة والعواقب أكثر من التطوير، فيُقوَّض دوره في دعم تطوير التدريس.':'<b>الغرضان حاضران معًا.</b> وجودهما ليس مشكلة؛ المهم أن يكون الغرض واضحًا وصريحًا ويظل محورًا للتركيز.';
+{
+const main=document.getElementById('main'),toc=document.getElementById('toc'),btn=document.getElementById('tocBtn'),scrim=document.getElementById('scrim'),hdr=document.getElementById('hdr');
+let cur=0;
+toc.innerHTML=PARTS.map((pt,k)=>`<div class="${pt.c}"><h3>${ic(pt.i)}${pt.n}</h3><ol>${P.map((p,i)=>p.k===k?`<li><a href="#${p.id}" data-go="${p.id}">${p.t}</a></li>`:'').join('')}</ol></div>`).join('');
+const setToc=o=>{toc.classList.toggle('open',o);scrim.hidden=!o;btn.setAttribute('aria-expanded',o)};
+const show=(i,push)=>{
+ i=Math.max(0,Math.min(P.length-1,i));cur=i;const p=P[i],pt=PARTS[p.k];
+ main.className=pt.c;hdr.className=pt.c;
+ main.innerHTML=`<article class="page">${p.k&&p.k<5&&!/<span class="chip"/.test(p.h.slice(0,200))?`<span class="chip">${ic(pt.i)}${pt.n}</span>`:''}${p.h}</article>
+ <div class="pager"><button class="btn" type="button" id="prev" ${i?'':'disabled'}>→ السابق</button><span class="pgn">${i+1} / ${P.length}</span><button class="btn" type="button" id="next" ${i<P.length-1?'':'disabled'}>التالي ←</button></div>`;
+ document.getElementById('pgn').textContent=`صفحة ${i+1} من ${P.length}`;
+ document.getElementById('progBar').style.width=((i+1)/P.length*100)+'%';
+ toc.querySelectorAll('a').forEach(a=>a.toggleAttribute('aria-current',a.dataset.go===p.id));
+ document.title=p.k?p.t+' · كتاب قيادة المنظمة التفاعلي':'كتاب قيادة المنظمة التفاعلي';
+ if(push&&location.hash!=='#'+p.id){try{history.replaceState(null,'','#'+p.id)}catch(e){location.hash=p.id}}
+ try{localStorage.setItem('qm-book-page',p.id)}catch(e){}
+ window.scrollTo({top:0});
+ initPage();
+};
+const idx=id=>P.findIndex(p=>p.id===id);
+const initPage=()=>{
+ const q=document.getElementById('quiz');
+ if(q){q.innerHTML=QZ.map((x,n)=>`<div class="qi" data-n="${n}"><p class="s">${x[0]}</p><div class="o">${QO.map((o,j)=>`<button type="button" data-qa="${j}">${o}</button>`).join('')}</div><p class="fb" hidden></p></div>`).join('')}
+ const b=document.getElementById('bal');if(b)upd(b);
+};
+const upd=b=>{const v=+b.value;document.getElementById('beam').style.transform=`rotate(${(50-v)/50*12}deg)`;document.getElementById('balOut').innerHTML=BAL(v)};
+document.addEventListener('click',e=>{
+ const g=e.target.closest('[data-go]');
+ if(g){e.preventDefault();const j=idx(g.dataset.go);if(j>-1){setToc(false);show(j,true)}return}
+ if(e.target.closest('#next')){show(cur+1,true);return}
+ if(e.target.closest('#prev')){show(cur-1,true);return}
+ const f=e.target.closest('.flip');if(f){f.setAttribute('aria-pressed',f.getAttribute('aria-pressed')!=='true');return}
+ const t=e.target.closest('[data-tab]');
+ if(t){const box=t.closest('.tabs'),n=+t.dataset.tab;box.querySelectorAll(':scope>.tl>button').forEach((x,k)=>x.setAttribute('aria-selected',k===n));box.querySelectorAll(':scope>.tp').forEach((x,k)=>x.hidden=k!==n);return}
+ const a=e.target.closest('[data-qa]');
+ if(a){const it=a.closest('.qi'),n=+it.dataset.n,j=+a.dataset.qa,r=QZ[n][1],fb=it.querySelector('.fb');
+  it.classList.remove('ok','no');it.classList.add(j===r?'ok':'no');fb.hidden=false;
+  fb.textContent=(j===r?'✓ أحسنت: ':'✗ الأقرب: ')+QO[r]+' — '+QF[r];
+  it.dataset.done=j===r?'1':'0';
+  const all=[...document.querySelectorAll('.qi')],d=all.filter(x=>x.dataset.done);
+  document.getElementById('qscore').textContent=d.length?`نتيجتك: ${d.filter(x=>x.dataset.done==='1').length} من ${all.length}`:'';return}
+});
+document.addEventListener('input',e=>{if(e.target.id==='bal')upd(e.target)});
+btn.addEventListener('click',()=>setToc(!toc.classList.contains('open')));
+scrim.addEventListener('click',()=>setToc(false));
+document.addEventListener('keydown',e=>{
+ if(e.target.closest('input,textarea'))return;
+ if(e.key==='Escape')setToc(false);
+ if(e.key==='ArrowLeft')show(cur+1,true);
+ if(e.key==='ArrowRight')show(cur-1,true);
+});
+window.addEventListener('hashchange',()=>{const j=idx(location.hash.slice(1));if(j>-1&&j!==cur)show(j,false)});
+let start=idx(location.hash.slice(1));
+if(start<0){try{start=idx(localStorage.getItem('qm-book-page')||'')}catch(e){}}
+show(start<0?0:start,false);
+}
+</script>
+</body></html>
